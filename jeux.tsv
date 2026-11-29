@@ -890,7 +890,7 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <Nintendo Wii U>	Shovel Knight	PAL (boite FR)	WUP-P-WKNP	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon	Complet	Shovel Knight (2).jpg	Shovel Knight (1).jpg	Shovel Knight (3).jpg								0	0	0
 <PC>	Warhammer 40.000 : Chaos Gate [Big Box]			0	1	0	0	0						Le jeu est en double dans la boite, c'est le jeu en loose acheté sur EBAY le 05/10/2015 pour 9.67 €											0	0	0
 <PC>	Warhammer 40.000 : Rites of War [Big Box]			0	1	0	0	0						Le jeu est en double dans la boite, c'est le jeu en loose acheté sur EBAY le 05/10/2015 pour 9.67 €											0	0	0
-<Sony Playstation>	Warhammer : Dans l'Ombre du Rat Corn	PAL (boite FR)	SLES-00028	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon	Complet	Warhammer  Dans l'Ombre du Rat Corn (2).jpg	Warhammer  Dans l'Ombre du Rat Corn (1).jpg	Warhammer  Dans l'Ombre du Rat Corn (3).jpg	Warhammer  Dans l'Ombre du Rat Corn (4).jpg							0	26.79	0
+<Sony Playstation>	Warhammer : Dans l'Ombre du Rat Cornu	PAL (boite FR)	SLES-00028	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon	Complet	Warhammer  Dans l'Ombre du Rat Corn (2).jpg	Warhammer  Dans l'Ombre du Rat Corn (1).jpg	Warhammer  Dans l'Ombre du Rat Corn (3).jpg	Warhammer  Dans l'Ombre du Rat Corn (4).jpg							0	26.79	0
 <Sony PSP>	Warhammer 40.000 : Squad Command	PAL (boite multi-langue)	ULES-00873	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon		Warhammer 40.000  Squad Command (2).jpg	Warhammer 40.000  Squad Command (1).jpg	Warhammer 40.000  Squad Command (3).jpg	Warhammer 40.000  Squad Command (4).jpg							0	0	0
 <Microsoft XBox 360>	Syndicate [2012]	PAL (boite FR)	-	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon	Notice	Syndicate [2012] (2).jpg	Syndicate [2012] (1).jpg	Syndicate [2012] (3).jpg	Syndicate [2012] (4).jpg							0	0	0
 <Sony PSP>	Sid Meier's Pirates! [2004]	PAL (boite FR)	ULES-00688	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon	Notice	Sid Meier's Pirates (2).jpg	Sid Meier's Pirates (1).jpg	Sid Meier's Pirates (3).jpg	Sid Meier's Pirates (4).jpg							0	0	0
@@ -5133,7 +5133,7 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <Evercade>	Blaze Evercade Arcade - 23 - Visco Arcade 1			1	0	0	0	0																	0	0	0
 <Evercade>	Blaze Evercade Arcade - 24 - Visco Arcade 2			1	0	0	0	0																	0	0	0
 <Sony Playstation 5>	Brigandine Abyss Deluxe Edition	PAL (boite FR)	PPSA-2752	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		Brigandine Abyss Deluxe Edition (2).jpg	Brigandine Abyss Deluxe Edition (1).jpg									0	0	0
-<PC>	Diablo : Hellfire [Big Box]			0	1	0	0	0						Le jeu est en double dans la boite, c'est le jeu en loose acheté sur EBAY le 05/12/2014 pour 12 €											0	0	20
+<PC>	Diablo : Hellfire [Big Box]			0	1	0	0	0						Le jeu est en double dans la boite, c'est le jeu en loose acheté sur EBAY le 05/12/2014 pour 12 €											0	0	40
 <PC>	Diablo II Battle Chest (inclus Lord of Destruction)			1	0	0	0	0						Notice											0	34.38	0
 <PC>	Warcraft III Battle Chest			0	1	0	0	0						Notice											0	0	25
 <PC>	Starcraft Battle Chest (inclus Brood War)			1	0	0	0	0						Notice											0	0	0
@@ -5407,3 +5407,22 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <Sony PS Plus>	Call of Duty: WWII			1	0	0	0	1																	0	0	0
 <Sony PS Plus>	Mafia III			1	0	0	0	1																	0	0	0
 <PC>	MechWarrior			0	0	0	1	0																	0	0	0
+<PC>	Warhammer : Dans l'Ombre du Rat Cornu [Big Box]			0	0	0	1	0						Notice											0	0	0
+<PC>	Star Wars Galactic Battlegrounds Saga [Big Box]			0	0	0	1	0						Notice											0	0	0
+<PC>	King's Quest I: Quest for the Crown [Big Box]			0	0	0	1	0																	0	0	0
+<PC>	King's Quest II: Romancing the Throne [Big Box]			0	0	0	1	0																	0	0	0
+<PC>	King's Quest III: To Heir Is Human [Big Box]			0	0	0	1	0																	0	0	0
+<PC>	King's Quest IV: The Perils of Rosella [Big Box]			0	0	0	1	0																	0	0	0
+<PC>	King's Quest V: Absence Makes the Heart Go Yonder [Big Box]			0	0	0	1	0																	0	0	0
+<PC>	King's Quest VI: Heir Today, Gone Tomorrow [Big Box]			0	0	0	1	0																	0	0	0
+<PC>	King's Quest VII: The Princeless Bride [Big Box]			0	0	0	1	0																	0	0	0
+<PC>	King's Quest: Mask of Eternity (KQ VIII)			0	0	0	1	0																	0	0	0
+<PC>	King's Quest Collector's Edition [Big Box]			0	1	0	0	0																	0	0	70
+<PC>	King's Quest Collection Series [Big Box]			0	0	0	1	0																	0	0	0
+<PC>	 Under a killing room [Big Box]			0	0	0	1	0																	0	0	0
+<PC>	Deathtrap Dungeon [Big Box]			0	0	0	1	0																	0	0	0
+<PC>	Might & Magic I [Big Box]			0	0	0	1	0																	0	0	0
+<PC>	Might & Magic II [Big Box]			0	0	0	1	0																	0	0	0
+<PC>	Might & Magic III [Big Box]			0	0	0	1	0																	0	0	0
+<PC>	Might & Magic IV [Big Box]			0	0	0	1	0																	0	0	0
+<PC>	Might & Magic V [Big Box]			0	0	0	1	0																	0	0	0
