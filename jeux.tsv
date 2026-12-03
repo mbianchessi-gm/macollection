@@ -177,7 +177,7 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <Nintendo Game Boy>	Advance Wars 2 - Black Hole Rising			1	0	0	0	0						Boite + cale, pas de notice											0	0	0
 <Nintendo Game Boy>	Metroid Fusion			1	0	0	0	0						Boite + cale mais pas de notice											0	98.48	0
 <Nintendo Game Boy>	Metroid - Zero Mission			1	0	0	0	0																	0	234.57	0
-<Nintendo Game Boy>	The Legend of Zelda - Oracle of Ages			0	0	1	0	0			Absente	Absente	Absente												0	0	0
+<Nintendo Game Boy>	The Legend of Zelda - Oracle of Ages	PAL	CGB-AZ8P-EUR	1	0	0	0	0	Bon	Bon état (usure Normal)	Absente	Absente	Absente		The Legend of Zelda - Oracle of Ages (3).jpg	The Legend of Zelda - Oracle of Ages (1).jpg	The Legend of Zelda - Oracle of Ages (2).jpg	The Legend of Zelda - Oracle of Ages (4).jpg							0	0	0
 <Nintendo (Super)>	R-Type III - The Third Lightning	NESC-J	SHVC-ER-JPN	1	0	0	0	0	Bon	Bon état (usure Normal)	Absente	Absente	Absente		R-Type III - The Third Lightning (2).jpg	R-Type III - The Third Lightning (1).jpg	R-Type III - The Third Lightning (3).jpg								0	0	0
 <Nintendo Game Boy>	Golden Sun			1	0	0	0	0						Boite + cale + notice											0	0	0
 <Nintendo Game Boy>	R-Type II	PAL	DMG-RZ-FAH	1	0	0	0	0	Bon	Bon état (usure Normal)	Absente	Absente	Absente		R-Type II (2).jpg	R-Type II (1).jpg	R-Type II (3).jpg	R-Type II (4).jpg							0	0	0
@@ -185,7 +185,7 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <Nintendo Game Boy>	Breath of Fire			1	0	0	0	0						Boite + cale + notice											0	0	0
 <Nintendo Game Boy>	Super Mario Land	PAL	DMG-ML-FAH	1	0	0	0	0	Bon	Bon état (usure Normal)	Absente	Absente	Absente	+ Notice	Super Mario Land (2).jpg	Super Mario Land (1).jpg	Super Mario Land (3).jpg	Super Mario Land (4).jpg							0	0	0
 <Nintendo Game Boy>	Super Mario Bros. DX			0	0	0	1	0																	0	0	0
-<Nintendo Game Boy>	The Legend of Zelda - Oracle of Seasons			0	0	1	0	0			Absente	Absente	Absente												0	0	0
+<Nintendo Game Boy>	The Legend of Zelda - Oracle of Seasons	PAL	CGB-AZ7P-EUR	1	0	0	0	0	Bon	Bon état (usure Normal)	Absente	Absente	Absente		The Legend of Zelda - Oracle of Seasons (3).jpg	The Legend of Zelda - Oracle of Seasons (1).jpg	The Legend of Zelda - Oracle of Seasons (2).jpg	The Legend of Zelda - Oracle of Seasons (4).jpg							0	0	0
 <Nintendo Game Boy>	Shining Soul			1	0	0	0	0																	0	0	0
 <Nintendo Game Boy>	Shadow Warriors: Ninja Gaiden	PAL	DMG-NG-FAH	1	0	0	0	0	Bon	Bon état (usure Normal)	Absente	Absente	Absente		Shadow Warriors_GB (2).jpg	Shadow Warriors_GB (1).jpg	Shadow Warriors_GB (3).jpg	Shadow Warriors_GB (4).jpg							0	0	0
 <Nintendo Game Boy>	Classic NES Series - Metroid			1	0	0	0	0						Boite + cale + notice											0	0	0
@@ -696,10 +696,10 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <PC EA>	Mass Effect 3			1	0	0	0	1						Origin											0	0	0
 <Sony Playstation 3>	Need for Speed - Hot Pursuit Limited Edition			1	0	0	0	0						Notice											0	0	0
 <Sony Playstation 3>	_Console Sony Playstation 3 avec 1 manette			1	0	0	0	0																	0	0	0
-<Sega Mega Drive>	_Console Sega Megadrive II avec 2 manettes	PAL (boite FR)	-	1	0	0	0	0	Très bon	Très bon	Très bon	Moyen	Très bon	En boite											0	0	0
-<Nintendo 64>	_Console Nintendo 64	PAL (boite FR)	-	1	0	0	0	0	Très bon	Très bon	Très bon	Moyen	Moyen (sale/déchirure)		_Console Nintendo 64 (5).jpg	_Console Nintendo 64 (1).jpg	_Console Nintendo 64 (2).jpg	_Console Nintendo 64 (3).jpg	_Console Nintendo 64 (6).jpg	_Console Nintendo 64 (7).jpg	_Console Nintendo 64 (8).jpg	_Console Nintendo 64 (9).jpg	_Console Nintendo 64 (10).jpg	_Console Nintendo 64 (11).jpg	0	0	0
+<Sega Mega Drive>	_Console Sega Megadrive II avec 2 manettes	PAL	-	1	0	0	0	0	Très bon	Très bon	Très bon	Moyen	Très bon	En boite											0	0	0
+<Nintendo 64>	_Console Nintendo 64	PAL	-	1	0	0	0	0	Très bon	Très bon	Très bon	Moyen	Moyen (sale/déchirure)		_Console Nintendo 64 (5).jpg	_Console Nintendo 64 (1).jpg	_Console Nintendo 64 (2).jpg	_Console Nintendo 64 (3).jpg	_Console Nintendo 64 (6).jpg	_Console Nintendo 64 (7).jpg	_Console Nintendo 64 (8).jpg	_Console Nintendo 64 (9).jpg	_Console Nintendo 64 (10).jpg	_Console Nintendo 64 (11).jpg	0	0	0
 <Nintendo 64>	Super Mario 64	PAL	-	1	0	0	0	0	Bon	Bon état (usure Normal)	Absente	Absente	Absente		Super Mario 64 (2).jpg	Super Mario 64 (1).jpg									0	0	0
-<Sony Playstation 2>	_Console Sony Playstation 2	PAL (boite FR)	-	1	0	0	0	0	Très bon	Très bon	Très bon	Bon (léger Défaut)	Très bon	Une carte mémoire rose SONY est incluse, achat EBAY du 20/12/2012 pour 4,90 € ajouté au prix d'achat de la console.											0	0	0
+<Sony Playstation 2>	_Console Sony Playstation 2	PAL	-	1	0	0	0	0	Très bon	Très bon	Très bon	Bon (léger Défaut)	Très bon	Une carte mémoire rose SONY est incluse, achat EBAY du 20/12/2012 pour 4,90 € ajouté au prix d'achat de la console.											0	0	0
 <PC EA>	Need for Speed Shift			1	0	0	0	1																	0	0	0
 <PC>	Tom Clancy's Rainbow Six (12) : Lockdown	PAL (boite FR)	-	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon		Tom Clancy's Rainbow Six (13)  Lockdown.jpg	Tom Clancy's Rainbow Six (12)  Lockdown.jpg									0	0	0
 <PC>	Total War - Shogun 2 - Fall of the Samurai [Limited Edition]	PAL (boite FR)	-	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon	STEAM Complet	Total War - Shogun 2 - Fall of the Samurai [Limited Edition] (2).jpg	Total War - Shogun 2 - Fall of the Samurai [Limited Edition] (1).jpg									0	0	0
@@ -708,10 +708,10 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <Microsoft XBox 360>	Asura's Wrath	PAL (boite FR)	-	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon	Notice	Asura's Wrath (2).jpg	Asura's Wrath (1).jpg	Asura's Wrath (3).jpg	Asura's Wrath (4).jpg							0	0	0
 <PC>	Diablo III	PAL (boite FR)	-	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon		Diablo III (2).jpg	Diablo III (1).jpg									0	0	0
 <Microsoft Xbox>	_Console Microsoft Xbox avec 2 manettes			1	0	0	0	0																	0	0	0
-<Nintendo (Super)>	_Console Nintendo (Super)	PAL (boite FR)	-	1	0	0	0	0	Très bon	Très bon	Très bon	Moyen	Très bon	Un nettoyage du connecteur PIN à faire	_Console Nintendo (Super) (4).jpg	_Console Nintendo (Super) (1).jpg	_Console Nintendo (Super) (2).jpg	_Console Nintendo (Super) (3).jpg	_Console Nintendo (Super) (5).jpg	_Console Nintendo (Super) (6).jpg	_Console Nintendo (Super) (7).jpg	_Console Nintendo (Super) (8).jpg	_Console Nintendo (Super) (9).jpg	_Console Nintendo (Super) (11).jpg	0	0	0
-<Nintendo Gamecube>	_Console Nintendo Gamecube	PAL (boite FR)	-	1	0	0	0	0	Très bon	Très bon	Absente	Bon (léger Défaut)	Bon (léger Défaut/déchirure)	2 cartes mémoires dans la boite Une seconde manette BigBen est disponible	_Console Nintendo Gamecube (13).jpg	_Console Nintendo Gamecube (10).jpg	_Console Nintendo Gamecube (14).jpg	_Console Nintendo Gamecube (12).jpg	_Console Nintendo Gamecube (11).jpg	_Console Nintendo Gamecube (9).jpg	_Console Nintendo Gamecube (7).jpg	_Console Nintendo Gamecube (5).jpg	_Console Nintendo Gamecube (4).jpg	_Console Nintendo Gamecube (2).jpg	0	0	0
+<Nintendo (Super)>	_Console Nintendo (Super)	PAL	-	1	0	0	0	0	Très bon	Très bon	Très bon	Moyen	Très bon	Un nettoyage du connecteur PIN à faire	_Console Nintendo (Super) (4).jpg	_Console Nintendo (Super) (1).jpg	_Console Nintendo (Super) (2).jpg	_Console Nintendo (Super) (3).jpg	_Console Nintendo (Super) (5).jpg	_Console Nintendo (Super) (6).jpg	_Console Nintendo (Super) (7).jpg	_Console Nintendo (Super) (8).jpg	_Console Nintendo (Super) (9).jpg	_Console Nintendo (Super) (11).jpg	0	0	0
+<Nintendo Gamecube>	_Console Nintendo Gamecube	PAL	-	1	0	0	0	0	Très bon	Très bon	Absente	Bon (léger Défaut)	Bon (léger Défaut/déchirure)	2 cartes mémoires dans la boite Une seconde manette BigBen est disponible	_Console Nintendo Gamecube (13).jpg	_Console Nintendo Gamecube (10).jpg	_Console Nintendo Gamecube (14).jpg	_Console Nintendo Gamecube (12).jpg	_Console Nintendo Gamecube (11).jpg	_Console Nintendo Gamecube (9).jpg	_Console Nintendo Gamecube (7).jpg	_Console Nintendo Gamecube (5).jpg	_Console Nintendo Gamecube (4).jpg	_Console Nintendo Gamecube (2).jpg	0	0	0
 <Nintendo 3DS>	_Console Nintendo 3DS Noir Cosmos			1	0	0	0	0						Complète											0	0	0
-<Sony PSP>	_Console Sony PSP 3004 [Piano Black]	PAL (boite FR)	-	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon	Complet	_Console Sony PSP 3004 [Piano Black] (2).jpg	_Console Sony PSP 3004 [Piano Black] (1).jpg	_Console Sony PSP 3004 [Piano Black] (3).jpg	_Console Sony PSP 3004 [Piano Black] (4).jpg	_Console Sony PSP 3004 [Piano Black] (5).jpg	_Console Sony PSP 3004 [Piano Black] (6).jpg					0	0	0
+<Sony PSP>	_Console Sony PSP 3004 [Piano Black]	PAL	-	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon	Complet	_Console Sony PSP 3004 [Piano Black] (2).jpg	_Console Sony PSP 3004 [Piano Black] (1).jpg	_Console Sony PSP 3004 [Piano Black] (3).jpg	_Console Sony PSP 3004 [Piano Black] (4).jpg	_Console Sony PSP 3004 [Piano Black] (5).jpg	_Console Sony PSP 3004 [Piano Black] (6).jpg					0	0	0
 <Nintendo Game Boy>	_Console Nintendo Game Boy Advance SP	PAL	-	1	0	0	0	0	Très bon	Très bon	Très bon	Bon (léger Défaut)	Bon (léger Défaut/déchirure)		_Console Nintendo Game Boy Advance SP (2).jpg	_Console Nintendo Game Boy Advance SP (1).jpg	_Console Nintendo Game Boy Advance SP (6).jpg	_Console Nintendo Game Boy Advance SP (7).jpg	_Console Nintendo Game Boy Advance SP (8).jpg	_Console Nintendo Game Boy Advance SP (9).jpg	_Console Nintendo Game Boy Advance SP (3).jpg	_Console Nintendo Game Boy Advance SP (4).jpg	_Console Nintendo Game Boy Advance SP (5).jpg		0	0	0
 <PC Steam>	Call of Duty : Modern Warfare 3			1	0	0	0	1						Complet											0	0	0
 <Microsoft XBox 360>	Street Fighter IV	PAL (boite FR)	-	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon	Notice	Street Fighter IV (2).jpg	Street Fighter IV (1).jpg	Street Fighter IV (3).jpg	Street Fighter IV (4).jpg							0	0	0
@@ -731,15 +731,15 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <Microsoft XBox 360>	Halo 4	PAL (boite FR)	HND-00051	1	0	0	0	0	Neuf	Neuf	Neuf	Neuf	Neuf	Notice	Halo 4 (2).jpg	Halo 4 (1).jpg	Halo 4 (3).jpg	Halo 4 (4).jpg							0	0	0
 <Nintendo DS>	Metroid Prime - Hunters - First Hunt	PAL (boite multi-langue)	NTR-AMFP-EU6	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon		Metroid Prime - Hunters - First Hunt (2).jpg	Metroid Prime - Hunters - First Hunt (1).jpg	Metroid Prime - Hunters - First Hunt (3).jpg	Metroid Prime - Hunters - First Hunt (4).jpg							0	0	0
 <Microsoft XBox 360>	_Console Microsoft Xbox 360 Call Of Duty: Modern Warfare 3 [Limited Edition] (2 manettes)			1	0	0	0	0						Je l'ai acheté sans le jeu. J'ai acheté le jeu à part, il a donc sa propre fiche.											0	0	0
-<Nintendo Wii>	_Console Nintendo Wii	PAL (boite FR)	-	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon		_Console Nintendo Wii (4).jpg	_Console Nintendo Wii (1).jpg	_Console Nintendo Wii (2).jpg	_Console Nintendo Wii (3).jpg	_Console Nintendo Wii (5).jpg	_Console Nintendo Wii (6).jpg	_Console Nintendo Wii (7).jpg	_Console Nintendo Wii (8).jpg	_Console Nintendo Wii (9).jpg	_Console Nintendo Wii (10).jpg	0	0	0
-<Nintendo Wii U>	_Console Nintendo Wii U	PAL (boite FR)	-	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon		_Console Nintendo Wii U (4).jpg	_Console Nintendo Wii U (1).jpg	_Console Nintendo Wii U (2).jpg	_Console Nintendo Wii U (3).jpg	_Console Nintendo Wii U (5).jpg	_Console Nintendo Wii U (6).jpg	_Console Nintendo Wii U (8).jpg	_Console Nintendo Wii U (9).jpg	_Console Nintendo Wii U (10).jpg	_Console Nintendo Wii U (11).jpg	0	0	0
-<Nintendo>	_Console Nintendo	PAL (boite FR)	-	1	0	0	0	0	Très bon	Très bon	Très bon	Bon (léger Défaut)	Très bon		_Console Nintendo (4).jpg	_Console Nintendo (1).jpg	_Console Nintendo (2).jpg	_Console Nintendo (3).jpg	_Console Nintendo (5).jpg	_Console Nintendo (6).jpg	_Console Nintendo (7).jpg	_Console Nintendo (8).jpg			0	0	0
-<Sega Master System>	_Console Sega Master System II (Alex Kidd in Miracle World intégré) + Cartouche Sonic  the Hedgehog)	PAL (boite FR)	-	1	0	0	0	0	Très bon	Très bon	Très bon	Bon (léger Défaut)	Très bon		_Console Sega Master System II (2).jpg	_Console Sega Master System II (1).jpg	_Console Sega Master System II (3).jpg	_Console Sega Master System II (4).jpg	_Console Sega Master System II (6).jpg	_Console Sega Master System II (7).jpg	_Console Sega Master System II (8).jpg				0	0	0
+<Nintendo Wii>	_Console Nintendo Wii	PAL	-	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon		_Console Nintendo Wii (4).jpg	_Console Nintendo Wii (1).jpg	_Console Nintendo Wii (2).jpg	_Console Nintendo Wii (3).jpg	_Console Nintendo Wii (5).jpg	_Console Nintendo Wii (6).jpg	_Console Nintendo Wii (7).jpg	_Console Nintendo Wii (8).jpg	_Console Nintendo Wii (9).jpg	_Console Nintendo Wii (10).jpg	0	0	0
+<Nintendo Wii U>	_Console Nintendo Wii U	PAL	-	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon		_Console Nintendo Wii U (4).jpg	_Console Nintendo Wii U (1).jpg	_Console Nintendo Wii U (2).jpg	_Console Nintendo Wii U (3).jpg	_Console Nintendo Wii U (5).jpg	_Console Nintendo Wii U (6).jpg	_Console Nintendo Wii U (8).jpg	_Console Nintendo Wii U (9).jpg	_Console Nintendo Wii U (10).jpg	_Console Nintendo Wii U (11).jpg	0	0	0
+<Nintendo>	_Console Nintendo	PAL	-	1	0	0	0	0	Très bon	Très bon	Très bon	Bon (léger Défaut)	Très bon		_Console Nintendo (4).jpg	_Console Nintendo (1).jpg	_Console Nintendo (2).jpg	_Console Nintendo (3).jpg	_Console Nintendo (5).jpg	_Console Nintendo (6).jpg	_Console Nintendo (7).jpg	_Console Nintendo (8).jpg			0	0	0
+<Sega Master System>	_Console Sega Master System II (Alex Kidd in Miracle World intégré) + Cartouche Sonic  the Hedgehog)	PAL	-	1	0	0	0	0	Très bon	Très bon	Très bon	Bon (léger Défaut)	Très bon		_Console Sega Master System II (2).jpg	_Console Sega Master System II (1).jpg	_Console Sega Master System II (3).jpg	_Console Sega Master System II (4).jpg	_Console Sega Master System II (6).jpg	_Console Sega Master System II (7).jpg	_Console Sega Master System II (8).jpg				0	0	0
 <Sega DreamCast>	_Console Sega Dreamcast			1	0	0	0	0																	0	0	0
 <Sega Saturn>	_Console Sega Saturn avec 2 manettes			1	0	0	0	0																	0	0	0
-<Sega Game Gear>	_Console Sega Game Gear			1	0	0	0	0							_Console Sega Game Gear (2).jpg	_Console Sega Game Gear (1).jpg	_Console Sega Game Gear (3).jpg	_Console Sega Game Gear (4).jpg	_Console Sega Game Gear (5).jpg	_Console Sega Game Gear (6).jpg	_Console Sega Game Gear (12).jpg	_Console Sega Game Gear (13).jpg	_Console Sega Game Gear (15).jpg	_Console Sega Game Gear (17).jpg	0	0	0
-<Sony PSVita>	_Console Sony PSVita [Pack FIFA 15]			1	0	0	0	0																	0	0	0
-<Sony Playstation>	_Console Sony Playstation avec 2 manettes	PAL (boite FR)	-	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon												0	0	0
+<Sega Game Gear>	_Console Sega Game Gear	PAL	-	1	0	0	0	0	Très bon	Très bon	Très bon	Bon (léger Défaut)	Très bon		_Console Sega Game Gear (2).jpg	_Console Sega Game Gear (1).jpg	_Console Sega Game Gear (3).jpg	_Console Sega Game Gear (4).jpg	_Console Sega Game Gear (5).jpg	_Console Sega Game Gear (6).jpg	_Console Sega Game Gear (12).jpg	_Console Sega Game Gear (13).jpg	_Console Sega Game Gear (15).jpg	_Console Sega Game Gear (17).jpg	0	0	0
+<Sony PSVita>	_Console Sony PSVita [Pack FIFA 15]	PAL	-	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon												0	0	0
+<Sony Playstation>	_Console Sony Playstation avec 2 manettes	PAL	-	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon												0	0	0
 <Sony Playstation>	Street Fighter Collection 2	PAL (boite multi-langue)	SLES-01721	1	0	0	0	0	Bon	Bon état (usure Normal)	Absente	Très bon	Bon (léger Défaut/déchirure)	Sans notice et jaquette avant froisée (sans doute mouillée)	Street Fighter Collection 2 (2).jpg	Street Fighter Collection 2 (1).jpg	Street Fighter Collection 2 (3).jpg								0	0	0
 <PC>	American Conquest & Divided Nation & Fight Back (Pack)	PAL (boite multi-langue)	-	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon		American Conquest & Divided Nation & Fight Back (Pack) (2).jpg	American Conquest & Divided Nation & Fight Back (Pack) (1).jpg									0	0	0
 <PC>	Blitzkrieg - Burning Horizon	PAL (boite FR)	-	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon		Blitzkrieg - Burning Horizon (2).jpg	Blitzkrieg - Burning Horizon (1).jpg									0	0	0
@@ -899,7 +899,7 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <Sony Playstation 2>	Armored Core 2	PAL (boite FR)	SLES-50079	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon	Notice	Armored Core 2 (2).jpg	Armored Core 2 (1).jpg	Armored Core 2 (3).jpg	Armored Core 2 (4).jpg							0	0	0
 <Sony Playstation 2>	Armored Core 3	PAL (boite FR)	SLES-51399	1	0	0	0	0	Très bon	Bon état (usure Normal)	Très bon	Très bon	Très bon		Armored Core 3 (2).jpg	Armored Core 3 (1).jpg	Armored Core 3 (3).jpg	Armored Core 3 (4).jpg							0	0	0
 <Sony Playstation 3>	Armored Core 4			1	0	0	0	0						Notice											0	0	0
-<PC Steam>	Joe Dever's Lone Wolf			1	0	0	0	1																	0	0	0
+<PC Steam>	Joe Dever's Lone Wolf HD Remastered			1	0	0	0	1																	0	0	0
 <PC>	Anno 1602 : A la Conquête d'un Nouveau Monde [Big Box]			1	0	0	0	0						Big box											0	0	0
 <Sony PSVita>	Toukiden: The Age of Demons	PAL (boite FR)	PCSB-00478	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf	Scellé	Toukiden The Age of Demons (2).jpg	Toukiden The Age of Demons (1).jpg									0	0	0
 <PC Divers>	Marvel Heroes			1	0	0	0	1																	0	0	0
@@ -1367,7 +1367,7 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <PC Steam>	Bastion			1	0	0	0	1																	0	0	0
 <PC Steam>	BattleTech			1	0	0	0	1																	0	0	0
 <PC>	A Total War Saga : Thrones of Britannia (steelbook)	PAL (boite FR)	-	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon	STEAM	A Total War Saga  Thrones of Britannia (2).jpg	A Total War Saga  Thrones of Britannia (1).jpg									0	0	0
-<PC Steam>	NorthGard			1	0	0	0	1																	0	0	0
+<PC Steam>	Northgard: Definitive Edition			1	0	0	0	1																	0	0	0
 <Sony Playstation 4>	God of War [Playstation Hits] [2018]	PAL (boite FR)	CUSA-07410/H	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon		God of War [Playstation Hits] [2018] (2).jpg	God of War [Playstation Hits] [2018] (1).jpg									0	0	0
 <Sony Playstation 4>	Ni no Kuni II	PAL (boite FR)	CUSA-09243	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon		Ni no Kuni II (2).jpg	Ni no Kuni II (1).jpg									0	0	0
 <Nintendo DS>	Radiant Historia	NTSC-U	NTR-P-BRJE	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon		Radiant Historia (2).jpg	Radiant Historia (1).jpg	Radiant Historia (3).jpg	Radiant Historia (4).jpg							0	0	0
@@ -1382,7 +1382,7 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <PC Steam>	Everspace			1	0	0	0	1																	0	0	0
 <Nintendo (Super)>	Killer Instinct	PAL	SNSP-AKLP-FAH	1	0	0	0	0	Bon	Bon état (usure Normal)	Absente	Absente	Absente		Killer Instinct (2).jpg	Killer Instinct (1).jpg	Killer Instinct (3).jpg								0	12.09	0
 <Microsoft One>	The Crew 2	PAL (boite FR)	-	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf	Scellé	The Crew 2 (2).jpg	The Crew 2 (1).jpg									0	0	0
-<PC Steam>	Jurassic World Evolution			1	0	0	0	1																	0	0	0
+<PC Steam>	Jurassic World Evolution Deluxe Edition			1	0	0	0	1																	0	0	0
 <Sony Playstation 4>	The Lost Child	PAL (boite FR)	CUSA-10134	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon		The Lost Child (2).jpg	The Lost Child (1).jpg									0	0	0
 <Sony Playstation 4>	Battle Chasers : Nightwar	PAL (boite multi-langue)	CUSA-06673	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon		Battle Chasers  Nightwar (2).jpg	Battle Chasers  Nightwar (1).jpg									0	0	0
 <Sony Playstation 5>	Ys VIII : Lacrimosa of Dana [Deluxe Edition]	PAL (boite FR)	-	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon		Ys VIII  Lacrimosa of Dana [Deluxe Edition] (2).jpg	Ys VIII  Lacrimosa of Dana [Deluxe Edition] (1).jpg	Ys VIII  Lacrimosa of Dana [Deluxe Edition] (3).jpg								0	15.92	0
@@ -1625,7 +1625,7 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <Sony Playstation>	Xenogears (US)			0	0	0	1	0																	0	0	0
 <PC>	SimCity			0	0	0	1	0																	0	0	0
 <PC>	SimCity 2000 [Big Box]			1	0	0	0	0						Big box pour MAC											0	0	0
-<Nintendo DS>	_Console Nintendo DS Lite	PAL (boite FR)	-	1	0	0	0	0	Très bon	Très bon	Très bon	Bon (léger Défaut)	Très bon	En boite complet avec une seconde console. Donc j'ai deux factures:  73.69 pour la version boite sur Vinted 28.50pour la console nue sur Ebay (29/09/2020)	Console Nintendo DS Lite (3).jpg	Console Nintendo DS Lite (10).jpg	Console Nintendo DS Lite (1).jpg	Console Nintendo DS Lite (2).jpg	Console Nintendo DS Lite (4).jpg	Console Nintendo DS Lite (6).jpg	Console Nintendo DS Lite (13).jpg	Console Nintendo DS Lite (9).jpg	Console Nintendo DS Lite (5).jpg		0	0	0
+<Nintendo DS>	_Console Nintendo DS Lite	PAL	-	1	0	0	0	0	Très bon	Très bon	Très bon	Bon (léger Défaut)	Très bon	En boite complet avec une seconde console. Donc j'ai deux factures:  73.69 pour la version boite sur Vinted 28.50pour la console nue sur Ebay (29/09/2020)	Console Nintendo DS Lite (3).jpg	Console Nintendo DS Lite (10).jpg	Console Nintendo DS Lite (1).jpg	Console Nintendo DS Lite (2).jpg	Console Nintendo DS Lite (4).jpg	Console Nintendo DS Lite (6).jpg	Console Nintendo DS Lite (13).jpg	Console Nintendo DS Lite (9).jpg	Console Nintendo DS Lite (5).jpg		0	0	0
 <Sega DreamCast>	Street Fighter III Third Strike			0	0	0	1	0																	0	0	0
 <Sony Playstation 3>	Marvel Ultimate Alliance 2			1	0	0	0	0						Sans notice											0	0	0
 <Sony Playstation 2>	Burnout Dominator	PAL (boite FR)	SLES-54627	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon		Burnout Dominator (2).jpg	Burnout Dominator (1).jpg	Burnout Dominator (3).jpg	Burnout Dominator (4).jpg							0	0	0
@@ -1802,9 +1802,9 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <Microsoft XBox 360>	Medal of Honor : Warfighter	PAL (boite FR)	-	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon		Medal of Honor  Warfighter (2).jpg	Medal of Honor  Warfighter (1).jpg	Medal of Honor  Warfighter (3).jpg	Medal of Honor  Warfighter (4).jpg							0	0	0
 <Sony Playstation 4>	Until Dawn : Rush of Blood	PAL (boite FR)	CUSA-02350	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon		Until Dawn  Rush of Blood (2).jpg	Until Dawn  Rush of Blood (1).jpg									0	0	0
 <Sony Playstation 4>	Playstation VR Worlds	PAL (boite FR)	CUSA-01690	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon		Playstation VR Worlds (2).jpg	Playstation VR Worlds (1).jpg									0	0	0
-<Sony Playstation 4>	_Console Sony Playstation 4 -> AIM Controller			1	0	0	0	0	Très bon	Très bon	Absente	Absente	Absente												0	0	0
+<Sony Playstation 4>	_Console Sony Playstation 4 -> AIM Controller	PAL	-	1	0	0	0	0	Très bon	Très bon	Absente	Absente	Absente												0	0	0
 <Nintendo Switch>	Kingdom New Lands			0	0	0	1	0																	0	0	0
-<Sony Playstation 4>	_Console Sony Playstation 4 -> Casque VR + caméra			1	0	0	0	0						Caméra en loose Casque en boite, complet, juste 1 pixel mort											0	0	0
+<Sony Playstation 4>	_Console Sony Playstation 4 -> Casque VR + caméra	PAL	-	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon	Caméra en loose Casque en boite, complet, juste 1 pixel mort											0	0	0
 <Sony Playstation 4>	Astro Bot Rescue Mission	PAL (boite FR)	CUSA-12392	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf	Scellé	Astro Bot Rescue Mission (2).jpg	Astro Bot Rescue Mission (1).jpg									0	0	0
 <Sony Playstation 4>	Blood & Truth 	PAL (boite FR)	CUSA-11098	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf	Scellé	Blood & Truth  (2).jpg	Blood & Truth  (1).jpg									0	12.69	0
 <Nintendo DS>	Lock's Quest	PAL (boite multi-langue)	NTR-CSPP-FAH	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon	Notice	Lock's Quest (2).jpg	Lock's Quest (1).jpg	Lock's Quest (3).jpg	Lock's Quest (4).jpg							0	0	0
@@ -1965,7 +1965,7 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <Nintendo Switch>	Bravely Default II	PAL (boite FR)	HAC-AR5SB-FRA	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon		Bravely Default II (2).jpg	Bravely Default II (1).jpg									0	0	0
 <Sony Playstation 2>	Ratchet & Clank			0	1	0	0	0																	0	0	0
 <iOS>	Skylanders Ring of Heroes			1	0	0	0	1																	0	0	0
-<PC Steam>	Space Hulk Ascension			1	0	0	0	1																	0	0	0
+<PC Steam>	Space Hulk Ascension Ultimate Pack			1	0	0	0	1																	0	0	0
 <Microsoft Xbox>	Oddworld : La Fureur de l'Étranger	PAL (boite FR)	-	1	0	0	0	0	Bon	Bon état (usure Normal)	Très bon	Très bon	Très bon	Notice	Oddworld  La Fureur de l'Étranger (2).jpg	Oddworld  La Fureur de l'Étranger (1).jpg	Oddworld  La Fureur de l'Étranger (3).jpg	Oddworld  La Fureur de l'Étranger (4).jpg							0	0	0
 <Nintendo Switch>	Bloodstained: Curse of the Moon Chronicles (1 & 2)	PAL (boite JAP)	HAC-P-BCDPA	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		Bloodstained Curse of the Moon Chronicles (1 & 2) (2).jpg	Bloodstained Curse of the Moon Chronicles (1 & 2) (1).jpg									0	0	0
 <Nintendo Switch>	Brigandine: The Legend of Runersia Collector's Edition	PAL (boite FR)	HAC-AVDZC-EUR	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf	Scellé	Brigandine The Legend of Runersia Collector's Edition (2).jpg	Brigandine The Legend of Runersia Collector's Edition (1).jpg									0	0	0
@@ -2475,7 +2475,7 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <Microsoft Xbox>	The House of the Dead III	PAL (boite FR)	-	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon	Notice	The House of the Dead III (2).jpg	The House of the Dead III (1).jpg	The House of the Dead III (3).jpg	The House of the Dead III (4).jpg							0	0	0
 <Nintendo Switch>	Disney Classic Games Collection	PAL (boite FR)	HAC-AVEPD-FRA	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf	Scellé	Disney Classic Games Collection (2).jpg	Disney Classic Games Collection (1).jpg									0	0	0
 <Nintendo Wii U>	New Super Smash Bros. U	PAL (boite FR)	WUP-P-ARPP	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon		New Super Smash Bros. U (2).jpg	New Super Smash Bros. U (1).jpg	New Super Smash Bros. U (3).jpg								0	0	0
-<Sony Playstation 5>	_Console Sony Playstation 5 -> Manette Dual Sense Sony PlayStation 5 30th Anniversary	PAL (boite multi-langue)	-	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		Sony Playstation 5 - Manette sans fil DualSense - Édition limitée Ghost of Yotei - Gold (2).jpg	Sony Playstation 5 - Manette sans fil DualSense - Édition limitée Ghost of Yotei - Gold (1).jpg	Sony Playstation 5 - Manette sans fil DualSense - Édition limitée Ghost of Yotei - Gold (3).jpg	Sony Playstation 5 - Manette sans fil DualSense - Édition limitée Ghost of Yotei - Gold (4).jpg							0	0	0
+<Sony Playstation 5>	_Console Sony Playstation 5 -> Manette Dual Sense Sony PlayStation 5 30th Anniversary	PAL	-	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		Sony Playstation 5 - Manette sans fil DualSense - Édition limitée Ghost of Yotei - Gold (2).jpg	Sony Playstation 5 - Manette sans fil DualSense - Édition limitée Ghost of Yotei - Gold (1).jpg	Sony Playstation 5 - Manette sans fil DualSense - Édition limitée Ghost of Yotei - Gold (3).jpg	Sony Playstation 5 - Manette sans fil DualSense - Édition limitée Ghost of Yotei - Gold (4).jpg							0	0	0
 <Microsoft Xbox X>	_Console Microsoft Xbox Series X 1TO			1	0	0	0	0																	0	0	0
 <Nintendo Switch>	Butcher	PAL (boite multi-langue)	HAC-AF8VA-EUR	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf	Scellé	Butcher (2).jpg	Butcher (1).jpg									0	0	0
 <Nintendo Switch>	Cadence of Hyrule - Crypt of the NecroDancer Featuring The Legend of Zelda	PAL (boite FR)	HAC-	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf	Scellé	Cadence of Hyrule - Crypt of the NecroDancer Featuring The Legend of Zelda (2).jpg	Cadence of Hyrule - Crypt of the NecroDancer Featuring The Legend of Zelda (1).jpg									0	0	0
@@ -2595,7 +2595,7 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <Nintendo Switch>	King's Bounty II - Collector Edition	PAL (boite multi-langue)	HAC-	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf	Neuf scellé		King's Bounty II - Collector Edition.jpg									0	0	0
 <Sony Playstation 4>	The Quarry	PAL (boite FR)	CUSA-31820	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf	Scellé	The Quarry (2).jpg	The Quarry (1).jpg									0	0	0
 <PC Steam>	Songs of Conquest			1	0	0	0	1																	0	0	0
-<PC Steam>	Weird West			1	0	0	0	1																	0	0	0
+<PC Steam>	Weird West: Definitive Edition			1	0	0	0	1																	0	0	0
 <PC Steam>	Expeditions: Rome			1	0	0	0	1																	0	0	0
 <PC Steam>	Dune: Spice Wars			1	0	0	0	1																	0	0	0
 <Microsoft One>	Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles	PAL (boite FR)	-	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf	Scellé	Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles (2).jpg	Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles (1).jpg									0	0	0
@@ -2819,7 +2819,7 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <Sony Playstation 4>	LEGO Dimensions - Gollum	PAL (boite multi-langue)	-	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf	Scellé	LEGO Dimensions - Gollum (3).jpg	LEGO Dimensions - Gollum (1).jpg	LEGO Dimensions - Gollum (2).jpg								0	0	0
 <Nintendo Switch>	Planescape Torment / Icewind Dale Enhanced Edition	PAL (boite UK/US)	HAC-ARSGA-UKV	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf	Remboursement total de 17.99 € le 11/10/2023	Planescape Torment  Icewind Dale Enhanced Edition (2).jpg	Planescape Torment  Icewind Dale Enhanced Edition (1).jpg									0	0	0
 <Nintendo Switch>	Neverwinter Nights Enhanced Edition	PAL (boite multi-langue)	HAC-	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf	Remboursement total de 21.45 € le 11/10/2023	Neverwinter Nights Enhanced Edition (2).jpg	Neverwinter Nights Enhanced Edition (1).jpg									0	0	0
-<PC Steam>	Tom Clancy's The Division 2			1	0	0	0	1																	0	0	0
+<PC Steam>	Tom Clancy's The Division 2 Edition Warlords of New York			1	0	0	0	1																	0	0	0
 <PC>	Fallout 2 [Big Box]	PAL (boite FR)	-	1	0	0	0	0	Très bon	Très bon	Très bon	Bon (léger Défaut)	Très bon	Big box	Fallout 2 (2).jpg	Fallout 2 (1).jpg	Fallout 2 (3).jpg								0	0	0
 <PC>	Star Wars - X-Wing Alliance [Big Box]			1	0	0	0	0						Big box Contient le jeu en 2 exemplaires											0	0	0
 <PC EA>	Star Wars Battlefront II			1	0	0	0	1						Origin											0	0	0
@@ -2898,7 +2898,7 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <PC Steam>	GTA - Grand Theft Auto V			1	0	0	0	1																	0	0	0
 <PC Steam>	Grid			1	0	0	0	1																	0	0	0
 <PC Steam>	Hacknet			1	0	0	0	1																	0	0	0
-<PC Steam>	HellDivers : Super-Earth			1	0	0	0	1																	0	0	0
+<PC Steam>	HellDivers : Super-Earth Digital Deluxe Edition			1	0	0	0	1																	0	0	0
 <PC Steam>	Homefront			1	0	0	0	1																	0	0	0
 <PC Steam>	Just Cause 3			1	0	0	0	1																	0	0	0
 <PC Steam>	Stellaris Nova Edition			1	0	0	0	1																	0	0	0
@@ -2929,10 +2929,10 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <PC Steam>	Warhammer 40.000 : Inquisitor - Martyr			1	0	0	0	1																	0	0	0
 <PC Steam>	Warhammer Chaosbane			1	0	0	0	1																	0	0	0
 <PC Steam>	Ys Origin			1	0	0	0	1																	0	0	0
-<PC Steam>	The Witcher 3 : Wild Hunt			1	0	0	0	1																	0	0	0
+<PC Steam>	The Witcher 3: Wild Hunt – Complete Edition			1	0	0	0	1																	0	0	0
 <PC Steam>	Psychonauts!			1	0	0	0	1																	0	0	0
-<PC Steam>	Redout			1	0	0	0	1																	0	0	0
-<PC Steam>	Saints Row: The Third			1	0	0	0	1																	0	0	0
+<PC Steam>	Redout: Enhanced Edition			1	0	0	0	1																	0	0	0
+<PC Steam>	Saints Row: The Third – The Full Package			1	0	0	0	1																	0	0	0
 <PC Steam>	Star Renegades			1	0	0	0	1																	0	0	0
 <PC Steam>	Two Worlds : Epic Edition			1	0	0	0	1																	0	0	0
 <PC Steam>	Tropico 1			1	0	0	0	1																	0	0	0
@@ -2941,7 +2941,7 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <PC Steam>	Tropico 3 : Absolute Power			1	0	0	0	1																	0	0	0
 <PC Steam>	Tropico 4			1	0	0	0	1																	0	0	0
 <PC Steam>	Shadow Warrior [2014]			1	0	0	0	1																	0	0	0
-<PC Steam>	Sleeping Dogs			1	0	0	0	1																	0	0	0
+<PC Steam>	Sleeping Dogs: Definitive Edition			1	0	0	0	1																	0	0	0
 <PC Steam>	Space Hulk Deathwing Enhanced Edition			1	0	0	0	1																	0	0	0
 <PC Steam>	Space Hulk Deathwing			1	0	0	0	1																	0	0	0
 <PC Steam>	Space Hulk Tactics			1	0	0	0	1																	0	0	0
@@ -2954,7 +2954,7 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <PC Steam>	Portal : First Slice			1	0	0	0	1																	0	0	0
 <PC Steam>	Prey: Typhon Hunter			1	0	0	0	1																	0	0	0
 <PC Steam>	Warhammer : The End Times - Vermintide			1	0	0	0	1																	0	0	0
-<PC Steam>	Warhammer : Vermintide II			1	0	0	0	1																	0	0	0
+<PC Steam>	Warhammer: Vermintide II – Collector's Edition			1	0	0	0	1																	0	0	0
 <Microsoft Xbox>	XIII	PAL (boite FR)	-	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon		XIII (2).jpg	XIII (1).jpg	XIII (3).jpg	XIII (4).jpg							0	0	0
 <Nintendo Switch>	Panzer Dragoon: Remake			0	0	0	1	0																	0	0	0
 <Nintendo Switch>	LEGO 2K Drive [Awesome Edition]	PAL (boite FR)	HAC-A8G7A-FRA	1	0	0	0	0	Très bon	Très bon	Très bon	Bon (léger Défaut)	Très bon		LEGO 2K Drive (2).jpg	LEGO 2K Drive (1).jpg									0	0	0
@@ -2971,7 +2971,7 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <Nintendo Switch>	Sea of Stars	PAL (boite FR)	HAC-A6G7A-FRA	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		Sea of Stars (2).jpg	Sea of Stars (1).jpg									0	0	0
 <Nintendo Switch>	Trinity Trigger	PAL (boite FR)	HAC-AWYVF-FRA	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		Trinity Trigger (2).jpg	Trinity Trigger (1).jpg									0	0	0
 <Nintendo Switch>	The Last Spell	PAL (boite UK/US)	HAC-A9U4A-EUR	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf	Scellé	The Last Spell (2).jpg	The Last Spell (1).jpg									0	0	0
-<Sony Playstation>	_Console Sony Playstation One + 1 manette + carte mémoire	PAL (boite FR)	-	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon												0	0	0
+<Sony Playstation>	_Console Sony Playstation One + 1 manette + carte mémoire	PAL	-	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon												0	0	0
 <Sega Mega Drive>	Teenage Mutant Ninja Turtles : The Hyperstone Heist	PAL	T-95016-50	1	0	0	0	0	Très bon	Très bon	Bon (léger Défaut/déchirure)	Très bon	Très bon		Teenage Mutant Ninja Turtles  The Hyperstone Heist (2).jpg	Teenage Mutant Ninja Turtles  The Hyperstone Heist (1).jpg	Teenage Mutant Ninja Turtles  The Hyperstone Heist (3).jpg	Teenage Mutant Ninja Turtles  The Hyperstone Heist (4).jpg	Teenage Mutant Ninja Turtles  The Hyperstone Heist (5).jpg	Teenage Mutant Ninja Turtles  The Hyperstone Heist (6).jpg	Teenage Mutant Ninja Turtles  The Hyperstone Heist (7).jpg	Teenage Mutant Ninja Turtles  The Hyperstone Heist (8).jpg	Teenage Mutant Ninja Turtles  The Hyperstone Heist (9).jpg		0	181.14	0
 <Sony Playstation 5>	Alan Wake II [Deluxe Edition]	PAL (boite FR)	PPSA-23792	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		Alan Wake II [Deluxe Edition] (2).jpg	Alan Wake II [Deluxe Edition] (1).jpg									0	0	0
 <Nintendo Switch>	Star Ocean : The Second Story R	PAL (boite FR)	HAC-BBFWA-EUR	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		Star Ocean  The Second Story R (2).jpg	Star Ocean  The Second Story R (1).jpg									0	0	0
@@ -2991,7 +2991,7 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <PC Steam>	Baldur's Gate III			1	0	0	0	1																	0	0	0
 <Sega Mega Drive>	Samurai Shodown	PAL	670-6282-50	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon	Complet Une feuille notice détachée	Samurai Shodown (2).jpg	Samurai Shodown (1).jpg	Samurai Shodown (3).jpg	Samurai Shodown (4).jpg	Samurai Shodown (5).jpg	Samurai Shodown (6).jpg					0	0	0
 <Nintendo Switch>	Sonic Origins Plus	PAL (boite FR)	HAC-A6ASG-FRA	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf	Scellé	Sonic Origins Plus (2).jpg	Sonic Origins Plus (1).jpg									0	0	0
-<Sony Playstation 5>	_Console Sony PlayStation 5 -> Casque PS VR2 pack Horizon: Call of the Mountain			1	0	0	0	0																	0	0	0
+<Sony Playstation 5>	_Console Sony PlayStation 5 -> Casque PS VR2 pack Horizon: Call of the Mountain	PAL	-	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon												0	0	0
 <Nintendo Switch>	Days of Doom	PAL (boite multi-langue)	HAC-BCA8A-EUR	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf	Scellé	Days of Doom (2).jpg	Days of Doom (1).jpg									0	0	0
 <Nintendo Switch>	Doom Anthology	PAL (boite FR)	HAC-BGCKA-FRA	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		Doom Anthology (2).jpg	Doom Anthology (1).jpg	Doom Anthology (3).jpg	Doom Anthology (4).jpg							0	0	0
 <Nintendo Switch>	Pillars of Eternity			0	0	0	1	0																	0	0	0
@@ -3121,7 +3121,7 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <PC Steam>	Sniper : Ghost Warrior Contracts			1	0	0	0	1																	0	0	0
 <PC Steam>	Zombie Army Trilogy			1	0	0	0	1																	0	0	0
 <PC Steam>	Zombie Army 4: Dead War			1	0	0	0	1																	0	0	0
-<PC Steam>	Warhammer Age of Sigmar : Realms of Ruin			1	0	0	0	1																	0	0	0
+<PC Steam>	Warhammer Age of Sigmar : Realms of Ruin [Ultimate Edition]			1	0	0	0	1																	0	0	0
 <PC Steam>	Dungeon Siege III			1	0	0	0	1																	0	0	0
 <PC Steam>	Tomb Raider (2015) - Rise of the Tomb Raider: 20 Year Celebration			1	0	0	0	1																	0	0	0
 <PC Steam>	Back 4 Blood			1	0	0	0	1																	0	0	0
@@ -3170,7 +3170,7 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <PC Steam>	Saints Row IV			1	0	0	0	1																	0	0	0
 <PC Steam>	The Long Dark			1	0	0	0	1																	0	0	0
 <PC Steam>	Surviving Mars			1	0	0	0	1																	0	0	0
-<PC Steam>	Age of Wonders : Planetfall			1	0	0	0	1																	0	0	0
+<PC Steam>	Age of Wonders : Planetfall Deluxe Edition			1	0	0	0	1																	0	0	0
 <Nintendo Switch>	Warhammer 40.000 : Mechanicus	PAL (boite FR)	HAC-AU77A-FRA	1	0	0	0	0	Très bon	Très bon	Très bon	Bon (léger Défaut)	Très bon		Warhammer 40.000  Mechanicus (2).jpg	Warhammer 40.000  Mechanicus (1).jpg	Warhammer 40.000  Mechanicus (3).jpg								0	35.09	0
 <Nintendo Switch>	Contra : Operation Galuga	PAL (boite FR)	HAC-BBZRA-FRA	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		Contra  Operation Galuga (2).jpg	Contra  Operation Galuga (1).jpg									0	0	0
 <Microsoft Xbox>	Dark Project : Deadly Shadows			0	0	0	1	0																	0	0	0
@@ -3212,7 +3212,7 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <PC Steam>	Rising Storm 2: Vietnam			1	0	0	0	1																	0	0	0
 <PC Steam>	Children of Morta: Complete Edition			1	0	0	0	1																	0	0	0
 <PC Steam>	Warhammer Age of Sigmar : Tempestfall			1	0	0	0	1																	0	0	0
-<PC Steam>	Shadow Warrior 3			1	0	0	0	1																	0	0	0
+<PC Steam>	Shadow Warrior 3: Definitive Edition			1	0	0	0	1																	0	0	0
 <PC Steam>	Shadow Warrior Classic Redux			1	0	0	0	1																	0	0	0
 <PC Steam>	South Park : L'Annale du Destin			1	0	0	0	1																	0	0	0
 <Nintendo Switch>	The Lara Croft Collection			0	0	0	1	0																	0	0	0
@@ -3234,7 +3234,7 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <Microsoft One>	La Terre du Milieu : L'Ombre de la Guerre	PAL (boite multi-langue)	-	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		La Terre du Milieu  L'Ombre de la Guerre (2).jpg	La Terre du Milieu  L'Ombre de la Guerre (1).jpg									0	0	0
 <Microsoft One>	La Terre du Milieu : L'Ombre du Mordor	PAL (boite FR)	-	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		La Terre du Milieu  L'Ombre du Mordor (2).jpg	La Terre du Milieu  L'Ombre du Mordor (1).jpg									0	0	0
 <PC Divers>	Wuthering Waves			1	0	0	0	1																	0	0	0
-<PC Steam>	The Council			1	0	0	0	1																	0	0	0
+<PC Steam>	The Council – Complete Season			1	0	0	0	1																	0	0	0
 <PC Steam>	The Ascent			1	0	0	0	1																	0	0	0
 <PC Steam>	Amnesia : The Bunker			1	0	0	0	1																	0	0	0
 <PC Steam>	Battle Worlds : Kronos			1	0	0	0	1																	0	0	0
@@ -3542,7 +3542,7 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <PC Steam>	Sins of a Solar Empire : Rebellion			1	0	0	0	1																	0	0	0
 <PC Steam>	La Terre du Milieu : L'Ombre du Mordor			1	0	0	0	1						STEAM											0	0	0
 <PC Steam>	Endless Space 2			1	0	0	0	1						STEAM											0	0	0
-<PC Steam>	Carcassonne			1	0	0	0	1						Complet											0	0	0
+<PC Steam>	Carcassonne: The Official Board Game			1	0	0	0	1						Complet											0	0	0
 <PC Steam>	Mafia III : Definitive Edition			1	0	0	0	1						Coffret											0	0	0
 <PC Steam>	The Bureau: XCOM Declassified			1	0	0	0	1						STEAM Notice											0	0	0
 <PC Steam>	Mount & Blade			1	0	0	0	1																	0	0	0
@@ -3752,10 +3752,10 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <Nintendo 64>	_Console Nintendo 64 Expansion Pack	PAL	-	1	0	0	0	0	Très bon	Très bon	Absente	Absente	Absente		_Console Nintendo 64 (9).jpg	_Console Nintendo 64 (9).jpg									0	0	0
 <Sony Playstation>	Tenchu 2 : Birth of the Stealth Assassins			0	1	0	0	0																	0	0	30
 <Sony Playstation 2>	_Console Sony Playstation 2 slim			0	0	0	1	0																	0	0	0
-<Nintendo Switch>	_Amiibo Link n° 5 Super Smash Bros Collection			1	0	0	0	0																	0	0	0
-<Nintendo Switch>	_Amiibo Link enfant n° 70 Super Smash Bros Collection			1	0	0	0	0																	0	0	0
-<Nintendo Switch>	_Amiibo Amiibo - The Legend Of Zelda: Tears Of The Kingdom - Link			1	0	0	0	0																	0	0	0
-<Nintendo Switch>	_Amiibo Amiibo - The Legend of Zelda - Tears of The Kingdom - Ganondorf			1	0	0	0	0																	0	0	0
+<Nintendo Switch>	_Amiibo Link n° 5 Super Smash Bros Collection	PAL	-	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon		_Amiibo Link n° 5 Super Smash Bros Collection.jpg	_Amiibo Link n° 5 Super Smash Bros Collection.jpg									0	0	0
+<Nintendo Switch>	_Amiibo Link enfant n° 70 Super Smash Bros Collection	PAL	-	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon		_Amiibo Link enfant n° 70 Super Smash Bros Collection.jpg	_Amiibo Link enfant n° 70 Super Smash Bros Collection.jpg									0	0	0
+<Nintendo Switch>	_Amiibo Amiibo - The Legend Of Zelda: Tears Of The Kingdom - Link	PAL	-	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon		_Amiibo Amiibo - The Legend Of Zelda Tears Of The Kingdom - Link.jpg	_Amiibo Amiibo - The Legend Of Zelda Tears Of The Kingdom - Link.jpg									0	0	0
+<Nintendo Switch>	_Amiibo Amiibo - The Legend of Zelda - Tears of The Kingdom - Ganondorf	PAL	-	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		_Amiibo Amiibo - The Legend of Zelda - Tears of The Kingdom - Ganondorf.jpg	_Amiibo Amiibo - The Legend of Zelda - Tears of The Kingdom - Ganondorf.jpg									0	0	0
 <Sony Playstation>	Resident Evil Director's Cut	PAL (boite FR)	SLES-00970	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon	Notice Pas de jaquette avant	Resident Evil Director's Cut (2).jpg	Resident Evil Director's Cut (1).jpg	Resident Evil Director's Cut (3).jpg	Resident Evil Director's Cut (4).jpg	Resident Evil Director's Cut (5).jpg						0	89.23	0
 <Sony Playstation 2>	BloodRayne 2	NESC-J	SLES-53831	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon		BloodRayne 2 (2).jpg	BloodRayne 2 (1).jpg	BloodRayne 2 (3).jpg	BloodRayne 2 (4).jpg							0	41.45	0
 <Sony Playstation 2>	BloodRayne	PAL (boite FR)	SLES-51474	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon		BloodRayne (2).jpg	BloodRayne (1).jpg	BloodRayne (3).jpg	BloodRayne (4).jpg							0	27.8	0
@@ -3778,9 +3778,9 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <Sony Playstation 2>	Deadly Skies III (Lethal Skies)	PAL (boite FR)	SLES-52284	1	0	0	0	0	Très bon	Bon état (usure Normal)	Très bon	Très bon	Très bon		Deadly Skies III (2).jpg	Deadly Skies III (1).jpg	Deadly Skies III (3).jpg	Deadly Skies III (4).jpg							0	7.89	0
 <Microsoft Xbox>	Mortal Kombat: Shaolin Monks	PAL (boite FR)	-	1	0	0	0	0	Bon	Bon état (usure Normal)	Très bon	Très bon	Très bon		Mortal Kombat Shaolin Monks (2).jpg	Mortal Kombat Shaolin Monks (1).jpg	Mortal Kombat Shaolin Monks (3).jpg	Mortal Kombat Shaolin Monks (4).jpg							0	0	0
 <Sony Playstation 2>	Mega Man X Command Mission			0	0	0	1	0																	0	0	0
-<Sony PSP>	Wild Arms XF			0	1	0	0	0																	0	0	50
+<Sony PSP>	Wild Arms XF			0	1	0	0	0																	0	0	35
 <PC Steam>	Aliens : Dark Descent			1	0	0	0	1																	0	0	0
-<PC Steam>	Galactic Civilizations IV			1	0	0	0	1						STEAM											0	0	0
+<PC Steam>	Galactic Civilizations IV [Supernova Edition]			1	0	0	0	1						STEAM											0	0	0
 <PC Steam>	Headquarters: World War II			1	0	0	0	1						STEAM											0	0	0
 <PC Steam>	The Iron Oath			1	0	0	0	1						STEAM											0	0	0
 <PC Steam>	Stargate: Timekeepers			1	0	0	0	1						STEAM											0	0	0
@@ -3858,20 +3858,20 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <Nintendo DS>	Jump Ultimate Stars (Jap)			0	0	0	1	0																	0	0	0
 <Sony Playstation 5>	Resident Evil 4 Remake HD	PAL (boite FR)	PPSA-07412	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		Resident Evil 4 Remake HD (2).jpg	Resident Evil 4 Remake HD (1).jpg									0	0	0
 <Sony Playstation 3>	Dragon's Dogma : Dark Arisen			1	0	0	0	0																	0	9.99	0
-<Nintendo Switch>	_Amiibo Amiibo - Super Mario Peach			1	0	0	0	0																	0	0	0
-<Nintendo Switch>	_Amiibo Amiibo - Super Mario Luigi			1	0	0	0	0																	0	0	0
-<Nintendo Switch>	_Amiibo Amiibo - Ganondorf n° 41 Super Smash Bros Collection			1	0	0	0	0																	0	0	0
-<Nintendo Switch>	_Amiibo Amiibo - Lucario n° 21 Super Smash Bros Collection			1	0	0	0	0																	0	0	0
-<Nintendo Switch>	_Amiibo Amiibo - Mewtwo n° 51 Super Smash Bros Collection			1	0	0	0	0																	0	0	0
-<Nintendo Switch>	_Amiibo Amiibo - Wario n° 32 Super Smash Bros Collection			1	0	0	0	0																	0	0	0
+<Nintendo Switch>	_Amiibo Amiibo - Super Mario Peach	PAL	-	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		_Amiibo Amiibo - Super Mario Peach.jpg	_Amiibo Amiibo - Super Mario Peach.jpg									0	0	0
+<Nintendo Switch>	_Amiibo Amiibo - Super Mario Luigi	PAL	-	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		_Amiibo Amiibo - Super Mario Luigi.jpg	_Amiibo Amiibo - Super Mario Luigi.jpg									0	0	0
+<Nintendo Switch>	_Amiibo Amiibo - Ganondorf n° 41 Super Smash Bros Collection	PAL	-	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon		_Amiibo Amiibo - Ganondorf n° 41 Super Smash Bros Collection.jpg	_Amiibo Amiibo - Ganondorf n° 41 Super Smash Bros Collection.jpg									0	0	0
+<Nintendo Switch>	_Amiibo Amiibo - Lucario n° 21 Super Smash Bros Collection	PAL	-	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		_Amiibo Amiibo - Lucario n° 21 Super Smash Bros Collection.jpg	_Amiibo Amiibo - Lucario n° 21 Super Smash Bros Collection.jpg									0	0	0
+<Nintendo Switch>	_Amiibo Amiibo - Mewtwo n° 51 Super Smash Bros Collection	PAL	-	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		_Amiibo Amiibo - Mewtwo n° 51 Super Smash Bros Collection.jpg	_Amiibo Amiibo - Mewtwo n° 51 Super Smash Bros Collection.jpg									0	0	0
+<Nintendo Switch>	_Amiibo Amiibo - Wario n° 32 Super Smash Bros Collection	PAL	-	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		_Amiibo Amiibo - Wario n° 32 Super Smash Bros Collection.jpg	_Amiibo Amiibo - Wario n° 32 Super Smash Bros Collection.jpg									0	0	0
 <Nintendo Switch>	RPG Maker With	PAL (boite FR)	HAC-	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf	Scellé	RPG Maker With (2).jpg	RPG Maker With (1).jpg									0	0	0
 <Sony Playstation 5>	Steelrising	PAL (boite FR)	PPSA-05063	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		Steelrising (2).jpg	Steelrising (1).jpg									0	0	0
-<Nintendo Switch>	_Amiibo Amiibo - Samus n° 7 Super Smash Bros Collection			1	0	0	0	0																	0	0	0
-<Nintendo Switch>	_Amiibo Amiibo - Mega Man n° 27 Super Smash Bros Collection			1	0	0	0	0																	0	0	0
-<Nintendo Switch>	_Amiibo Amiibo - Marth n° 12 Super Smash Bros Collection			1	0	0	0	0																	0	0	0
-<Nintendo Switch>	_Amiibo Amiibo - Fire Emble Chrom			1	0	0	0	0																	0	0	0
-<Nintendo Switch>	_Amiibo Amiibo - Sora n° 93 Super Smash Bros Collection			1	0	0	0	0																	0	0	0
-<Nintendo Switch>	_Amiibo Amiibo - The Legend Of Zelda - Link Ocarina of Time			1	0	0	0	0																	0	0	0
+<Nintendo Switch>	_Amiibo Amiibo - Samus n° 7 Super Smash Bros Collection	PAL	-	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		_Amiibo Amiibo - Samus n° 7 Super Smash Bros Collection.jpg	_Amiibo Amiibo - Samus n° 7 Super Smash Bros Collection.jpg									0	0	0
+<Nintendo Switch>	_Amiibo Amiibo - Mega Man n° 27 Super Smash Bros Collection	PAL	-	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		_Amiibo Amiibo - Mega Man n° 27 Super Smash Bros Collection.jpg	_Amiibo Amiibo - Mega Man n° 27 Super Smash Bros Collection.jpg									0	0	0
+<Nintendo Switch>	_Amiibo Amiibo - Marth n° 12 Super Smash Bros Collection	PAL	-	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		_Amiibo Amiibo - Marth n° 12 Super Smash Bros Collection.jpg	_Amiibo Amiibo - Marth n° 12 Super Smash Bros Collection.jpg									0	0	0
+<Nintendo Switch>	_Amiibo Amiibo - Fire Emble Chrom	PAL	-	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		_Amiibo Amiibo - Fire Emble Chrom.jpg	_Amiibo Amiibo - Fire Emble Chrom.jpg									0	0	0
+<Nintendo Switch>	_Amiibo Amiibo - Sora n° 93 Super Smash Bros Collection	PAL	-	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		_Amiibo Amiibo - Sora n° 93 Super Smash Bros Collection.jpg	_Amiibo Amiibo - Sora n° 93 Super Smash Bros Collection.jpg									0	0	0
+<Nintendo Switch>	_Amiibo Amiibo - The Legend Of Zelda - Link Ocarina of Time	PAL	-	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		_Amiibo Amiibo - The Legend Of Zelda - Link Ocarina of Time.jpg	_Amiibo Amiibo - The Legend Of Zelda - Link Ocarina of Time.jpg									0	0	0
 <Sega Master System>	Ninja Gaiden	PAL (boite multi-langue)	7101	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon		Ninja Gaiden (2).jpg	Ninja Gaiden (1).jpg	Ninja Gaiden (3).jpg	Ninja Gaiden (4).jpg	Ninja Gaiden (5).jpg	Ninja Gaiden (6).jpg					0	0	0
 <Sony Playstation>	Dragon Ball : Ultimate Battle 22			0	0	0	1	0																	0	0	0
 <Sony Playstation>	Tales of Destiny II (US)			0	0	0	1	0																	0	0	0
@@ -3888,7 +3888,7 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <PC Steam>	Breachway			1	0	0	0	1						STEAM Notice											0	0	0
 <PC Steam>	Songs of Silence			1	0	0	0	1						STEAM Notice											0	0	0
 <PC Steam>	Cyber Shadow			1	0	0	0	1						STEAM Notice											0	0	0
-<Nintendo Switch>	_Amiibo Amiibo - Super Mario Mario			1	0	0	0	0																	0	0	0
+<Nintendo Switch>	_Amiibo Amiibo - Super Mario Mario	PAL	-	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		_Amiibo Amiibo - Super Mario Mario.jpg	_Amiibo Amiibo - Super Mario Mario.jpg									0	0	0
 <Sony Playstation 5>	Gal Guardians Servants of the Dark	PAL (boite multi-langue)	PPSA-27182	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		Gal Guardians Servants of the Dark (2).jpg	Gal Guardians Servants of the Dark (1).jpg									0	0	0
 <Sony Playstation 4>	Neptunia: Sisters VS Sisters			0	0	0	1	0																	0	0	0
 <Nintendo Switch>	Super Mario Maker 2			0	0	0	1	0																	0	0	0
@@ -3985,8 +3985,6 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <Sony Playstation>	Mega Man Legends 2			0	0	0	1	0																	0	0	0
 <Nintendo Game Boy>	Pokemon version Cristal			0	0	0	1	0																	0	0	0
 <Nintendo Game Boy>	Pokemon version Or			0	0	0	1	0																	0	0	0
-<Nintendo Game Boy>	The Legend of Zelda - Oracle of Ages			0	0	0	1	0																	0	0	0
-<Nintendo Game Boy>	The Legend of Zelda - Oracle of Seasons			0	0	0	1	0																	0	0	0
 <Nintendo Switch>	The Thing Remastered	PAL (boite FR)	HAC-P-BG4JA	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf	Boite avec code utilisé	The Thing  (2).jpg	The Thing  (1).jpg									0	0	0
 <Sony Playstation 5>	Anima Gate Of Memories I & II Remaster [Collector's Edition]	PAL (boite UK/US)	PPSA-28376	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		Anima Gate Of Memories I & II Remaster [Collector's Edition] (2).jpg	Anima Gate Of Memories I & II Remaster [Collector's Edition] (1).jpg									0	0	0
 <Nintendo Switch>	Turok Trilogy Bundle	PAL (boite FR)	HAC-BQRWA-FRA	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		Turok Trilogy Bundle (2).jpg	Turok Trilogy Bundle (1).jpg									0	0	0
@@ -4397,11 +4395,11 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <Nintendo Game Boy>	_Nintendo Game Boy Player (Game Cube)			0	0	0	1	0						Sans boite mais avec boite de rangement Nintendo officiel											0	0	0
 <Nintendo Game Boy>	Lunar Legend (US)			0	0	0	1	0																	0	0	0
 <PC Battle.Net>	Diablo IV : Vessel of Hatred			1	0	0	0	1																	0	0	0
-<Sony Playstation 5>	_Console Sony Playstation 5 -> Façades  - Ghost of Yotei Gold Limited Edition			1	0	0	0	0																	0	0	0
+<Sony Playstation 5>	_Console Sony Playstation 5 -> Façades  - Ghost of Yotei Gold Limited Edition	PAL	-	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf												0	0	0
 <Sony Playstation 5>	_Console Sony Playstation 5 -> Manette sans fil DualSense - Édition limitée Ghost of Yotei - Gold			1	0	0	0	0																	0	0	0
 <Sony Playstation 3>	Silent Hill : Homecoming			1	0	0	0	0																	0	33.98	0
 <Sony Playstation 5>	Ghost of Yotei			0	1	0	0	0																	0	0	49
-<Nintendo Switch>	_Amiibo Amiibo - The Legend Of Zelda - Link Majora's Mask			1	0	0	0	0																	0	0	0
+<Nintendo Switch>	_Amiibo Amiibo - The Legend Of Zelda - Link Majora's Mask	PAL	-	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		_Amiibo Amiibo - The Legend Of Zelda - Link Majora's Mask.jpg	_Amiibo Amiibo - The Legend Of Zelda - Link Majora's Mask.jpg									0	0	0
 <Nintendo Switch>	Cotton Fantasy	PAL (boite multi-langue)	HAC-A48D8-EUR	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		Cotton Fantasy (2).jpg	Cotton Fantasy (1).jpg									0	0	0
 <Nintendo Switch>	Rayman Legends Definitive Edition	PAL (boite FR)	HAC-ACVKA-FRA	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		Rayman Legends Definitive Edition (2).jpg	Rayman Legends Definitive Edition (1).jpg									0	0	0
 <Nintendo Switch>	Teenage Mutant Ninja Turtles: Les Mutants se Dechainent (Les tortues ninja)	PAL (boite FR)	HAC-BDQAA-FRA	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		Teenage Mutant Ninja Turtles Les Mutants se Dechainent (Les tortues ninja) (2).jpg	Teenage Mutant Ninja Turtles Les Mutants se Dechainent (Les tortues ninja) (1).jpg									0	0	0
@@ -4422,12 +4420,12 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <Nintendo Wii>	Soulcalibur Legends	PAL (boite multi-langue)	RVL-RSLP-FAH	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		Soulcalibur Legends (2).jpg	Soulcalibur Legends (1).jpg									0	0	0
 <Nintendo Switch>	_Console Nintendo Switch Lite [Black]			1	0	0	0	0																	0	0	0
 <Nintendo DS>	Naruto Shippuden Ninja Council	PAL (boite FR)	NTR-AN4P-FRA	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon		Naruto Shippuden Ninja Council (2).jpg	Naruto Shippuden Ninja Council (1).jpg	Naruto Shippuden Ninja Council (3).jpg	Naruto Shippuden Ninja Council (4).jpg							0	0	0
-<Nintendo Switch>	_Amiibo Amiibo - Fire Emble Tiki			1	0	0	0	0																	0	0	0
+<Nintendo Switch>	_Amiibo Amiibo - Fire Emble Tiki	PAL	-	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		_Amiibo Amiibo - Fire Emble Tiki.jpg	_Amiibo Amiibo - Fire Emble Tiki.jpg									0	0	0
 <Nintendo DS>	Naruto Shippuden Ninja Council 2			0	0	0	1	0																	0	0	0
 <Nintendo DS>	Naruto Shippuden Ninja Council 3			0	0	0	1	0																	0	0	0
 <Sega Saturn>	Last Bronx	PAL	MK81078-50	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon		Last Bronx (2).jpg	Last Bronx (1).jpg	Last Bronx (4).jpg	Last Bronx (3).jpg							0	35.19	0
 <Nintendo Switch>	Astérix & Obélix : Baffez-les tous !	PAL (boite FR)	HAC-AY5HA-FRA	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon		Astérix & Obélix  Baffez-les tous ! (2).jpg	Astérix & Obélix  Baffez-les tous ! (1).jpg									0	0	0
-<Nintendo Switch>	_Amiibo Samus & Vai-O-La Metroid Prime Beyond			1	0	0	0	0																	0	0	0
+<Nintendo Switch>	_Amiibo Samus & Vai-O-La Metroid Prime Beyond	PAL	-	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		_Amiibo Samus & Vai-O-La Metroid Prime Beyond.jpg	_Amiibo Samus & Vai-O-La Metroid Prime Beyond.jpg									0	0	0
 <Nintendo Switch>	Front Mission 3 : Remake	PAL (boite JAP)	HAC-BALLA-JPN	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf	Scellé	Front Mission 3  Remake (2).jpg	Front Mission 3  Remake (1).jpg									0	0	0
 <Sony Playstation 5>	The Outer Worlds 2			0	0	0	1	0																	0	0	0
 <PC Steam>	Anno 117 : Pax Romana			0	1	0	0	1																	0	0	0
@@ -4437,15 +4435,15 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <Sony Playstation 5>	Mindseye	PAL (boite multi-langue)	PPSA-28209	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		Mindseye (2).jpg	Mindseye (1).jpg									0	0	0
 <Sony Playstation 5>	Beneath	PAL (boite multi-langue)	PPSA-27640	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		Beneath (2).jpg	Beneath (1).jpg									0	0	0
 <Nintendo Switch>	Triggerheart EXELICA	PAL (boite multi-langue)	HAC-BEPGB-EUR	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		Triggerheart EXELICA (2).jpg	Triggerheart EXELICA (1).jpg									0	0	0
-<Nintendo Switch>	_Amiibo Amiibo - Super Mario Bowser			1	0	0	0	0																	0	0	0
+<Nintendo Switch>	_Amiibo Amiibo - Super Mario Bowser	PAL	-	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		_Amiibo Amiibo - Super Mario Bowser.jpg	_Amiibo Amiibo - Super Mario Bowser.jpg									0	0	0
 <PC Steam>	Classified: France '44			1	0	0	0	1																	0	0	0
 <PC Steam>	Republic of Pirates			1	0	0	0	1																	0	0	0
 <Nintendo Switch>	Teenage Mutant Ninja Turtles: Splintered Fate - Deluxe Edition	PAL (boite FR)	HAC-BHCYE-FRA	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		Teenage Mutant Ninja Turtles Splintered Fate - Deluxe Edition (2).jpg	Teenage Mutant Ninja Turtles Splintered Fate - Deluxe Edition (1).jpg									0	0	0
 <Nintendo Switch>	Phantom Breaker Battle Grounds Ultimate Day 1 Edition	PAL (boite multi-langue)	HAC-BBLWA-EUR	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		Phantom Breaker Battle Grounds Ultimate Day 1 Edition (2).jpg	Phantom Breaker Battle Grounds Ultimate Day 1 Edition (1).jpg									0	0	0
 <Nintendo Switch>	20XX / 30XX	PAL (boite UK/US)	HAC-BQ5PA-UKV	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		20XX  30XX (2).jpg	20XX  30XX (1).jpg									0	0	0
 <Nintendo Switch>	Ender Magnolia -Bloom The Mist-Deluxe Edition	PAL (boite UK/US)	HAC-BG6CA-FRG	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		Ender Magnolia (2).jpg	Ender Magnolia (1).jpg									0	0	0
-<Nintendo Switch>	_Amiibo Sylux Metroid Prime Beyond			1	0	0	0	0																	0	0	0
-<Nintendo Switch>	_Amiibo Samus Metroid Prime Beyond			1	0	0	0	0																	0	0	0
+<Nintendo Switch>	_Amiibo Sylux Metroid Prime Beyond	PAL	-	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		_Amiibo Sylux Metroid Prime Beyond.jpg	_Amiibo Sylux Metroid Prime Beyond.jpg									0	0	0
+<Nintendo Switch>	_Amiibo Samus Metroid Prime Beyond	PAL	-	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		_Amiibo Samus Metroid Prime Beyond.jpg	_Amiibo Samus Metroid Prime Beyond.jpg									0	0	0
 <Sony Playstation 5>	Ratchet & Clank : Rift Apart	PAL (boite FR)	PPAS-01474	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		Ratchet & Clank  Rift Apart (2).jpg	Ratchet & Clank  Rift Apart (1).jpg									0	0	0
 <Evercade>	Blaze Evercade - 49 - The Turrican Collection			1	0	0	0	0																	0	0	0
 <Evercade>	Blaze Evercade Arcade - 21 - Taito Arcade 3			1	0	0	0	0																	0	0	0
@@ -4481,8 +4479,8 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <Nintendo Switch>	The Last Ninja Collection	PAL (boite FR)	HAC-BJNNA-FRA	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf	Scellé	The Last Ninja Collection (2).jpg	The Last Ninja Collection (1).jpg									0	0	0
 <PC>	Strife			0	0	0	1	0																	0	0	0
 <Nintendo Switch 2>	Kirby Air Riders	PAL (boite FR)	BEE-AAABA-FRA	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		Kirby Air Riders (2).jpg	Kirby Air Riders (1).jpg									0	0	0
-<Nintendo Switch>	_Amiibo Amiibo - Fire Emble Alm			1	0	0	0	0																	0	0	0
-<Nintendo Switch>	_Amiibo Amiibo - The Legend Of Zelda: Tears Of The Kingdom - Riju			1	0	0	0	0																	0	0	0
+<Nintendo Switch>	_Amiibo Amiibo - Fire Emble Alm	PAL	-	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		_Amiibo Amiibo - Fire Emble Alm.jpg	_Amiibo Amiibo - Fire Emble Alm.jpg									0	0	0
+<Nintendo Switch>	_Amiibo Amiibo - The Legend Of Zelda: Tears Of The Kingdom - Riju	PAL	-	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		_Amiibo Amiibo - The Legend Of Zelda Tears Of The Kingdom - Riju.jpg	_Amiibo Amiibo - The Legend Of Zelda Tears Of The Kingdom - Riju.jpg									0	0	0
 <Nintendo Switch>	Kemco RPG Selection Vol. 1	PAL (boite multi-langue)	HAC-AV5NC-EUR	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		Kemco RPG Selection Vol. 1 (2).jpg	Kemco RPG Selection Vol. 1 (1).jpg									0	0	0
 <Nintendo Switch>	Touhou Luna Nights 5-Year Anniversary	PAL (boite multi-langue)	HAC-AZYKA-EUR	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		Touhou Luna Nights 5-Year Anniversary (2).jpg	Touhou Luna Nights 5-Year Anniversary (1).jpg									0	0	0
 <Nintendo Switch>	Mamorukun ReCurse!	PAL (boite multi-langue)	HAC-BGKUC-EUR	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		Mamorukun ReCurse! (2).jpg	Mamorukun ReCurse! (1).jpg									0	0	0
@@ -4668,7 +4666,7 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <Sony Playstation 4>	Mafia : Definitive Edition	PAL (boite FR)	CUSA-18100	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon		Mafia  Definitive Edition (2).jpg	Mafia  Definitive Edition (1).jpg									0	12.09	0
 <Sony Playstation 4>	Mafia III Definitive Edition	PAL (boite FR)	CUSA-03617	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon		Mafia III Definitive Edition (2).jpg	Mafia III Definitive Edition (1).jpg									0	0	0
 <Microsoft XBox 360>	Majin and the Forsaken Kingdom	PAL (boite FR)	-	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon		Majin and the Forsaken Kingdom (2).jpg	Majin and the Forsaken Kingdom (1).jpg	Majin and the Forsaken Kingdom (3).jpg	Majin and the Forsaken Kingdom (4).jpg							0	16.03	0
-<Nintendo DS>	_Console Nintendo DS Lite (manque chargeur)	PAL (boite FR)	-	1	0	0	0	0	Très bon	Très bon	Très bon	Bon (léger Défaut)	Très bon	En boite complet avec une seconde console. Donc j'ai deux factures, 73.69 pour la version boite sur Vinted + 28.50 d'une facture bien plus ancienne.	Console Nintendo DS Lite (manque chargeur) (3).jpg	Console Nintendo DS Lite (manque chargeur) (1).jpg	Console Nintendo DS Lite (manque chargeur) (2).jpg	Console Nintendo DS Lite (manque chargeur) (4).jpg	Console Nintendo DS Lite (7).jpg	Console Nintendo DS Lite (8).jpg	Console Nintendo DS Lite (9).jpg				0	25.09	0
+<Nintendo DS>	_Console Nintendo DS Lite (manque chargeur)	PAL	-	1	0	0	0	0	Très bon	Très bon	Très bon	Bon (léger Défaut)	Très bon	En boite complet avec une seconde console. Donc j'ai deux factures, 73.69 pour la version boite sur Vinted + 28.50 d'une facture bien plus ancienne.	Console Nintendo DS Lite (manque chargeur) (3).jpg	Console Nintendo DS Lite (manque chargeur) (1).jpg	Console Nintendo DS Lite (manque chargeur) (2).jpg	Console Nintendo DS Lite (manque chargeur) (4).jpg	Console Nintendo DS Lite (7).jpg	Console Nintendo DS Lite (8).jpg	Console Nintendo DS Lite (9).jpg				0	25.09	0
 <Sony Playstation 2>	Dirge of Cerberus : Final Fantasy VII	PAL (boite FR)	SLES-54185	1	0	0	0	0	Très bon	Très bon	Très bon	Très bon	Très bon		Dirge of Cerberus  Final Fantasy VII (2).jpg	Dirge of Cerberus  Final Fantasy VII (1).jpg	Dirge of Cerberus  Final Fantasy VII (3).jpg	Dirge of Cerberus  Final Fantasy VII (4).jpg							0	0	0
 <Sony PSVita>	Silent Hill : Book of Memories			0	1	0	0	0																	0	0	120
 <PC Steam>	Planet Coaster			1	0	0	0	1																	0	0	0
@@ -4682,7 +4680,7 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <Nintendo Switch>	Dead of Darkness	PAL (boite multi-langue)	HAC-NBJ9B-EUR	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		Dead of Darkness (2).jpg	Dead of Darkness (1).jpg									0	0	0
 <Nintendo Switch>	Operation Highjump The Fall of Berlin Collector's Edition			0	1	0	0	0																	0	0	0
 <Sony Playstation 5>	Invincible VS Collector's Edition	PAL (boite multi-langue)	PPSA-30568	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		Invincible VS Collector's Edition (2).jpg	Invincible VS Collector's Edition (1).jpg	Invincible VS Collector's Edition (3).jpg								0	0	0
-<Nintendo Switch>	Fallen City Brawl Special Edition			0	0	1	0	0																	0	0	0
+<Nintendo Switch>	Fallen City Brawl Special Edition	PAL (boite multi-langue)	HAC-A6C6A-EUR	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		Fallen City Brawl Special Edition (2).jpg	Fallen City Brawl Special Edition (1).jpg									0	0	0
 <Microsoft XBox 360>	Far Cry : The Wild Expedition	PAL (boite FR)	3000-64667	1	0	0	0	0	Très bon	Très bon	Très bon	Moyen	Très bon		Far Cry  The Wild Expedition (2).jpg	Far Cry  The Wild Expedition (1).jpg	Far Cry  The Wild Expedition (3).jpg	Far Cry  The Wild Expedition (4).jpg	Far Cry  The Wild Expedition (5).jpg	Far Cry  The Wild Expedition (6).jpg					0	0	0
 <Nintendo Switch>	Sworn Deluxe Edition	PAL (boite multi-langue)	HAC-BHANH-EUR	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		Sworn Deluxe Edition (2).jpg	Sworn Deluxe Edition (1).jpg									0	0	0
 <Nintendo Switch>	Hunt the Night	PAL (boite multi-langue)	HAC-A6FVA-EUR	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		Hunt the Night (2).jpg	Hunt the Night (1).jpg									0	0	0
@@ -4704,8 +4702,8 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <PC Steam>	Paragnosia			1	0	0	0	1																	0	0	0
 <Sony Playstation 2>	Phantasy Star Universe			0	0	0	1	0																	0	0	0
 <Sony Playstation 2>	Phantasy Star Universe : L'Ambition des Illuminus			0	0	0	1	0																	0	0	0
-<Microsoft One>	_Console Microsoft Xbox One S -> Chatpad	PAL (boite multi-langue)	-	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf	En boite	Microsoft Xbox One S - Chatpad (2).jpg	Microsoft Xbox One S - Chatpad (1).jpg	Microsoft Xbox One S - Chatpad (3).jpg	Microsoft Xbox One S - Chatpad (4).jpg	Microsoft Xbox One S - Chatpad (5).jpg						0	0	0
-<Microsoft One>	_Console Microsoft Xbox One S -> Manette	PAL (boite multi-langue)	-	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf	En boite	Microsoft Xbox One S - Manette (2).jpg	Microsoft Xbox One S - Manette (1).jpg	Microsoft Xbox One S - Manette (3).jpg								0	0	0
+<Microsoft One>	_Console Microsoft Xbox One S -> Chatpad	PAL	-	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf	En boite	Microsoft Xbox One S - Chatpad (2).jpg	Microsoft Xbox One S - Chatpad (1).jpg	Microsoft Xbox One S - Chatpad (3).jpg	Microsoft Xbox One S - Chatpad (4).jpg	Microsoft Xbox One S - Chatpad (5).jpg						0	0	0
+<Microsoft One>	_Console Microsoft Xbox One S -> Manette	PAL	-	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf	En boite	Microsoft Xbox One S - Manette (2).jpg	Microsoft Xbox One S - Manette (1).jpg	Microsoft Xbox One S - Manette (3).jpg								0	0	0
 <Sony Playstation 2>	Gradius V			0	1	0	0	0																	0	0	65
 <Sony Playstation 2>	God Hand			0	1	0	0	0																	0	0	0
 <Sega Master System>	Power Strike			0	0	0	1	0																	0	0	0
@@ -4933,7 +4931,7 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <Nintendo Switch>	Culdcept : The First Saturn Tribute Cepter Edition			1	0	0	0	0							Culdcept  The First Saturn Tribute Cepter Edition (2).jpg	Culdcept  The First Saturn Tribute Cepter Edition (1).jpg									0	0	0
 <Nintendo Switch>	Dementium : The Ward	PAL (boite multi-langue)	HAC-BFERA-EUR	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		Dementium  The Ward (2).jpg	Dementium  The Ward (1).jpg									0	0	0
 <Nintendo Switch>	Fairy Fencer F: Refrain Chord [Limited Edition]	PAL (boite UK/US)	HAC-A7QCE-EUR	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf	Notice	Fairy Fencer F Refrain Chord - Limited Edition (2).jpg	Fairy Fencer F Refrain Chord - Limited Edition (1).jpg	Fairy Fencer F Refrain Chord - Limited Edition (3).jpg								0	0	0
-<Nintendo Switch 2>	Layers of Fear: The Final Masterpiece Edition	PAL (boite multi-langue)	BEE-ABKMA-EUR	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf	Notice	Layers of Fear The Final Masterpiece Edition (2).jpg	Layers of Fear The Final Masterpiece Edition (1).jpg									0	0	0
+<Nintendo Switch 2>	Layers of Fear: The Final Masterpiece Edition	PAL (boite multi-langue)	BEE-ABKMA-EUR	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf	Avec les débours de livraison, AMAZON m'a offert le jeu.	Layers of Fear The Final Masterpiece Edition (2).jpg	Layers of Fear The Final Masterpiece Edition (1).jpg									0	0	0
 <Sony Playstation 5>	They Are Here Alien Abduction Horror			0	0	1	0	0						Notice											0	0	0
 <Sony Playstation 5>	Ys X: Proud Nordics: Deluxe Edition	PAL (boite FR)	PPSA-32457	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		Ys X Proud Nordics édition Deluxe (2).jpg	Ys X Proud Nordics édition Deluxe (1).jpg									0	0	0
 <Microsoft Xbox X>	Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2			0	1	0	0	0						Scellé											0	0	0
@@ -5400,7 +5398,7 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <Sony PS Plus>	Horizon Zero Dawn [Complete Edition]			1	0	0	0	1																	0	0	0
 <Sony PS Plus>	Valkyria Revolution			1	0	0	0	1																	0	0	0
 <Sony PS Plus>	STEEP			1	0	0	0	1																	0	0	0
-<Sony PS Plus>	Call of Duty: Black OPS: Cold War			1	0	0	0	1																	0	0	0
+<Sony PS Plus>	Call of Duty : Black Ops 5 : Cold War			1	0	0	0	1																	0	0	0
 <Sony PS Plus>	Horizon Call of the Mountain			1	0	0	0	1																	0	0	0
 <Sony PS Plus>	F1 25			1	0	0	0	1																	0	0	0
 <Sony PS Plus>	Call of Duty: WWII			1	0	0	0	1																	0	0	0
@@ -5425,3 +5423,4 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <PC>	Might & Magic III [Big Box]			0	0	0	1	0																	0	0	0
 <PC>	Might & Magic IV [Big Box]			0	0	0	1	0																	0	0	0
 <PC>	Might & Magic V [Big Box]			0	0	0	1	0																	0	0	0
+<PC Steam>	Dungeons of Dredmor			1	0	0	0	1																	0	0	0
