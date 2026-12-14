@@ -286,7 +286,7 @@ dialog::backdrop { background: rgb(10 12 24 / .6); }
       </label>
     </div>
     <div class="options">
-      <label><input type="checkbox" id="demat"> Inclure les jeux dématérialisés</label>
+      <label><input type="checkbox" id="demat" checked> Inclure les jeux dématérialisés</label>
       <label><input type="checkbox" id="photos"> Seulement les jeux avec photos</label>
       <button class="lien" id="reset" type="button">Réinitialiser les filtres</button>
       <span class="compteur" id="compteur"></span>
@@ -361,7 +361,7 @@ const MARQUES = [
 
 /* ============================================================ */
 const $ = id => document.getElementById(id);
-const etat = { liste: 'collection', q: '', console: '', marque: '', demat: false, etat: '', photos: false, tri: 'console' };
+const etat = { liste: 'collection', q: '', console: '', marque: '', demat: true, etat: '', photos: false, tri: 'console' };
 let JEUX = [];
 let RESULTATS = [];   // les jeux affichés, dans l'ordre de la liste (pour précédent / suivant)
 
@@ -647,8 +647,8 @@ function brancher() {
   $('legende').addEventListener('click', choixMarque);
 
   $('reset').addEventListener('click', () => {
-    Object.assign(etat, { q: '', console: '', marque: '', demat: false, etat: '', photos: false });
-    $('q').value = ''; $('console').value = ''; $('etat').value = ''; $('photos').checked = false; $('demat').checked = false;
+    Object.assign(etat, { q: '', console: '', marque: '', demat: true, etat: '', photos: false });
+    $('q').value = ''; $('console').value = ''; $('etat').value = ''; $('photos').checked = false; $('demat').checked = true;
     maj();
   });
 
