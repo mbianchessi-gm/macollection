@@ -190,6 +190,10 @@ dialog::backdrop { background: rgb(10 12 24 / .6); }
   border: 0; background: var(--hover); width: 36px; height: 36px; border-radius: 50%;
   cursor: pointer; font-size: 1.3rem; line-height: 1; flex: none;
 }
+.fiche-nav { display: flex; align-items: center; gap: 6px; flex: none; }
+.fiche-nav .position { font-size: .85rem; color: var(--muted); font-variant-numeric: tabular-nums; margin-right: 4px; white-space: nowrap; }
+.fermer:disabled { opacity: .35; cursor: default; }
+@media (max-width: 760px) { .fiche-nav .position { display: none; } }
 .fiche-corps { padding: 18px 22px 24px; }
 .galerie-principale {
   background: var(--hover); border-radius: 8px;
@@ -312,7 +316,12 @@ dialog::backdrop { background: rgb(10 12 24 / .6); }
       <h2 id="fiche-titre"></h2>
       <p id="fiche-sous"></p>
     </div>
-    <button class="fermer" id="fermer" type="button" aria-label="Fermer">×</button>
+    <div class="fiche-nav">
+      <span class="position" id="fiche-position"></span>
+      <button class="fermer" id="jeu-prec" type="button" aria-label="Jeu précédent" title="Jeu précédent (flèche haut)">‹</button>
+      <button class="fermer" id="jeu-suiv" type="button" aria-label="Jeu suivant" title="Jeu suivant (flèche bas)">›</button>
+      <button class="fermer" id="fermer" type="button" aria-label="Fermer">×</button>
+    </div>
   </div>
   <div class="fiche-corps" id="fiche-corps"></div>
 </dialog>
@@ -354,6 +363,7 @@ const MARQUES = [
 const $ = id => document.getElementById(id);
 const etat = { liste: 'collection', q: '', console: '', marque: '', demat: false, etat: '', photos: false, tri: 'console' };
 let JEUX = [];
+let RESULTATS = [];   // les jeux affichés, dans l'ordre de la liste (pour précédent / suivant)
 
 const norm = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -498,6 +508,7 @@ function rendreEtagere(base) {
 function rendre() {
   const base = JEUX.filter(j => passeFiltres(j, 'marque'));
   const res = trier(base.filter(j => !etat.marque || j.marque.nom === etat.marque));
+  RESULTATS = res;
   rendreOnglets();
   rendreEtagere(base);
   const L = listeActive();
@@ -582,7 +593,24 @@ function ouvrirFiche(j) {
   html += '<dl class="details">' + lignes.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('') + '</dl>';
   $('fiche-corps').innerHTML = html;
   ficheJeu = j; photoActive = 0;
-  $('fiche').showModal();
+
+  // Position dans la liste affichée + flèches précédent / suivant
+  const pos = RESULTATS.indexOf(j);
+  $('fiche-position').textContent = pos >= 0 ? `${nb(pos + 1)} / ${nb(RESULTATS.length)}` : '';
+  $('jeu-prec').disabled = pos <= 0;
+  $('jeu-suiv').disabled = pos < 0 || pos >= RESULTATS.length - 1;
+
+  if (!$('fiche').open) $('fiche').showModal();
+  $('fiche').scrollTop = 0;
+}
+
+function changerDeJeu(pas) {
+  const pos = RESULTATS.indexOf(ficheJeu);
+  const suivant = RESULTATS[pos + pas];
+  if (pos < 0 || !suivant) return;
+  ouvrirFiche(suivant);
+  // Si le bouton cliqué devient inactif (début / fin de liste), on garde le focus dans la fiche
+  if (document.activeElement && document.activeElement.disabled) $('fermer').focus();
 }
 
 /* ---------- Événements ---------- */
@@ -639,6 +667,8 @@ function brancher() {
     else if (e.target.tagName === 'IMG') e.target.parentElement.classList.add('manque');
   }, true);
   $('fermer').addEventListener('click', () => $('fiche').close());
+  $('jeu-prec').addEventListener('click', () => changerDeJeu(-1));
+  $('jeu-suiv').addEventListener('click', () => changerDeJeu(1));
   $('fiche').addEventListener('click', e => {
     if (e.target === $('fiche')) $('fiche').close();
     const m = e.target.closest('[data-photo]');
@@ -649,6 +679,8 @@ function brancher() {
   $('fiche').addEventListener('keydown', e => {
     if (e.key === 'ArrowRight') montrerPhoto(photoActive + 1);
     if (e.key === 'ArrowLeft') montrerPhoto(photoActive - 1);
+    if (e.key === 'ArrowUp' || e.key === 'PageUp') { e.preventDefault(); changerDeJeu(-1); }
+    if (e.key === 'ArrowDown' || e.key === 'PageDown') { e.preventDefault(); changerDeJeu(1); }
   });
   window.addEventListener('hashchange', lireHash);
 }
