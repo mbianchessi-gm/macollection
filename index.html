@@ -166,6 +166,24 @@ header p { margin: 0; color: var(--muted); }
   border: 1px solid var(--line); color: var(--muted); white-space: nowrap;
 }
 .puce.forte { background: var(--tag); color: var(--tag-ink); border-color: transparent; }
+
+/* Sous-niveau DLC : la tranche de couleur continue, la liste s'aligne sous le titre */
+.dlc { border-left: 6px solid var(--c); padding: 0 14px 8px 228px; margin-top: -2px; font-size: .9rem; }
+.dlc summary {
+  cursor: pointer; color: var(--accent); width: max-content; padding: 2px 0;
+  list-style: none; display: flex; align-items: center; gap: 6px;
+}
+.dlc summary::-webkit-details-marker { display: none; }
+.dlc summary::before { content: "▸"; transition: transform .15s; display: inline-block; }
+.dlc[open] summary::before { transform: rotate(90deg); }
+.dlc ul { list-style: none; margin: 4px 0 2px; padding: 0 0 0 14px; border-left: 2px solid var(--line); }
+.dlc li { padding: 3px 0 3px 12px; position: relative; color: var(--ink); }
+.dlc li::before { content: ""; position: absolute; left: -2px; top: 50%; width: 8px; border-top: 2px solid var(--line); }
+.dlc li + li { border-top: 0; }
+.dlc li.trouve { font-weight: 700; background: rgb(242 193 78 / .28); border-radius: 4px; }
+.fiche-dlc-titre { font: 800 1.1rem/1.2 var(--display); margin: 22px 0 8px; }
+.fiche-dlc { margin: 0; padding-left: 20px; columns: 2 260px; column-gap: 24px; }
+.fiche-dlc li { break-inside: avoid; padding: 2px 0; }
 .plus { display: block; margin: 18px auto 0; }
 .btn {
   border: 1px solid var(--line); background: var(--surface); border-radius: 8px;
@@ -247,6 +265,7 @@ dialog::backdrop { background: rgb(10 12 24 / .6); }
   .etat:empty { display: none; }
   .etat::before { content: attr(data-l) " : "; color: var(--muted); font-weight: 400; }
   .options .compteur { margin-left: 0; width: 100%; }
+  .dlc { padding-left: 14px; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 </style>
@@ -288,6 +307,7 @@ dialog::backdrop { background: rgb(10 12 24 / .6); }
     <div class="options">
       <label><input type="checkbox" id="demat" checked> Inclure les jeux dématérialisés</label>
       <label><input type="checkbox" id="photos"> Seulement les jeux avec photos</label>
+      <label id="option-dlc" hidden><input type="checkbox" id="tout-dlc"> Déplier tous les DLC</label>
       <button class="lien" id="reset" type="button">Réinitialiser les filtres</button>
       <span class="compteur" id="compteur"></span>
     </div>
@@ -361,7 +381,7 @@ const MARQUES = [
 
 /* ============================================================ */
 const $ = id => document.getElementById(id);
-const etat = { liste: 'collection', q: '', console: '', marque: '', demat: true, etat: '', photos: false, tri: 'console' };
+const etat = { liste: 'collection', q: '', console: '', marque: '', demat: true, etat: '', photos: false, tri: 'console', toutDlc: false };
 let JEUX = [];
 let RESULTATS = [];   // les jeux affichés, dans l'ordre de la liste (pour précédent / suivant)
 
@@ -403,12 +423,26 @@ function lireTSV(texte) {
   if (kPrixVente < 0) kPrixVente = nbNommees + 1;
   if (kPrixVu < 0) kPrixVu = nbNommees + 2;
 
-  return lignes.map((ligne, i) => {
+  // DLC : une ligne « DLC = 1 » se rattache au dernier jeu lu juste au-dessus.
+  const kDlc = col('DLC'), kTitreDlc = col('Titre DLC');
+  const jeux = [];
+  let orphelins = 0;
+
+  lignes.forEach(ligne => {
     const c = ligne.split('\t');
     const v = k => (k >= 0 && c[k] !== undefined) ? c[k].trim() : '';
+    if (kDlc >= 0 && v(kDlc) === '1') {
+      const mere = jeux[jeux.length - 1];
+      const titreDlc = v(kTitreDlc);
+      if (mere && titreDlc) {
+        mere.dlc.push({ titre: titreDlc, cherche: norm(titreDlc) });
+      } else orphelins++;
+      return;
+    }
     const console_ = v(C['Série']).replace(/^<|>$/g, '').trim() || 'Sans console';
     const j = {
-      id: i,
+      id: jeux.length,
+      dlc: [],
       titre: v(C['Titre']) || '(sans titre)',
       console: console_,
       marque: marqueDe(console_),
@@ -434,8 +468,11 @@ function lireTSV(texte) {
     j.loose = j.etatBoite === 'Absente' && j.etatJaquette === 'Absente';
     j.noticeAbsente = j.etatNotice === 'Absente' && !j.loose;
     j.cherche = norm([j.titre, j.console, j.code, j.commentaires].join(' '));
-    return j;
+    jeux.push(j);
   });
+  jeux.forEach(j => j.dlc.sort((a, b) => coll.compare(a.titre, b.titre)));
+  if (orphelins) console.warn(`${orphelins} ligne(s) DLC sans jeu mère ignorée(s).`);
+  return jeux;
 }
 
 /* ---------- Filtrage ---------- */
@@ -448,9 +485,18 @@ function passeFiltres(j, sauf) {
   if (etat.photos && !j.photos.length) return false;
   if (etat.q) {
     const mots = norm(etat.q).split(/\s+/).filter(Boolean);
-    if (!mots.every(m => j.cherche.includes(m))) return false;
+    if (!mots.every(m => j.cherche.includes(m)) && !dlcTrouves(j).length) return false;
   }
   return true;
+}
+
+// DLC dont le titre contient tous les mots recherchés
+// (seulement si le jeu mère n'est pas déjà trouvé par son propre titre)
+function dlcTrouves(j) {
+  if (!etat.q || !j.dlc.length) return [];
+  const mots = norm(etat.q).split(/\s+/).filter(Boolean);
+  if (mots.every(m => j.cherche.includes(m))) return [];
+  return j.dlc.filter(d => mots.every(m => d.cherche.includes(m)));
 }
 
 const coll = new Intl.Collator('fr', { sensitivity: 'base', numeric: true });
@@ -483,6 +529,19 @@ function puces(j) {
   if (j.demat) p.push('<span class="puce">Dématérialisé</span>');
   if (j.aVendre && etat.liste !== 'avendre') p.push('<span class="puce forte">À vendre</span>');
   return p.join('');
+}
+
+// Sous-niveau DLC sous le jeu mère, repliable
+const dlcOuverts = new Set();
+function blocDlc(j) {
+  if (!j.dlc.length) return '';
+  const trouves = dlcTrouves(j);
+  const ouvert = etat.toutDlc || dlcOuverts.has(j.id) || trouves.length > 0;
+  const n = j.dlc.length;
+  return `<details class="dlc" data-dlc="${j.id}"${ouvert ? ' open' : ''}>
+    <summary>${n} DLC${trouves.length ? ` <span class="sous">(${trouves.length} correspond${trouves.length > 1 ? 'ent' : ''} à la recherche)</span>` : ''}</summary>
+    <ul>${j.dlc.map(d => `<li${trouves.includes(d) ? ' class="trouve"' : ''}>${esc(d.titre)}</li>`).join('')}</ul>
+  </details>`;
 }
 
 function rendreOnglets() {
@@ -522,7 +581,7 @@ function rendre() {
 
   $('liste').innerHTML = res.map(j => {
     const z = texteZone(j.zone);
-    return `<li><button class="jeu" data-id="${j.id}">
+    return `<li style="--c:${j.marque.c}"><button class="jeu" data-id="${j.id}">
       <span class="tranche" style="--c:${j.marque.c}"></span>
       <span class="col-console">${esc(j.console)}</span>
       ${vignette(j)}
@@ -530,11 +589,13 @@ function rendre() {
       <span class="etats">${celluleEtat('Général', j.etatGeneral)}${celluleEtat('Disque', j.etatDisque)}${celluleEtat('Notice', j.etatNotice)}${celluleEtat('Boîte', j.etatBoite)}${celluleEtat('Jaquette', j.etatJaquette)}</span>
       ${cellPrix(j)}
       <span class="puces">${puces(j)}</span>
-    </button></li>`;
+    </button>${blocDlc(j)}</li>`;
   }).join('');
   $('tableau').hidden = !res.length;
   $('vide').hidden = !!res.length;
   let compte = res.length === 1 ? '1 jeu' : nb(res.length) + ' jeux';
+  const nbDlc = res.reduce((s, j) => s + j.dlc.length, 0);
+  if (nbDlc) compte += ` + ${nb(nbDlc)} DLC`;
   if (L.prix) {
     const total = res.reduce((s, j) => s + j[L.prix], 0);
     if (total > 0) compte += ` (${L.libellePrix.toLowerCase()} total : ${euros.format(total)})`;
@@ -591,6 +652,10 @@ function ouvrirFiche(j) {
     ['Commentaires', j.commentaires],
   ].filter(([, v]) => v);
   html += '<dl class="details">' + lignes.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('') + '</dl>';
+  if (j.dlc.length) {
+    html += `<h3 class="fiche-dlc-titre">${j.dlc.length} DLC</h3><ul class="fiche-dlc">` +
+      j.dlc.map(d => `<li>${esc(d.titre)}</li>`).join('') + '</ul>';
+  }
   $('fiche-corps').innerHTML = html;
   ficheJeu = j; photoActive = 0;
 
@@ -631,6 +696,12 @@ function brancher() {
   ['console', 'etat', 'tri'].forEach(id => $(id).addEventListener('change', e => { etat[id] = e.target.value; maj(); }));
   $('photos').addEventListener('change', e => { etat.photos = e.target.checked; maj(); });
   $('demat').addEventListener('change', e => { etat.demat = e.target.checked; maj(); });
+  $('tout-dlc').addEventListener('change', e => { etat.toutDlc = e.target.checked; if (!etat.toutDlc) dlcOuverts.clear(); maj(); });
+  // On retient les blocs DLC ouverts à la main (l'événement « toggle » ne remonte pas : capture)
+  $('liste').addEventListener('toggle', e => {
+    const d = e.target.closest && e.target.closest('[data-dlc]'); if (!d) return;
+    if (d.open) dlcOuverts.add(+d.dataset.dlc); else dlcOuverts.delete(+d.dataset.dlc);
+  }, true);
 
   $('onglets').addEventListener('click', e => {
     const b = e.target.closest('[data-liste]'); if (!b) return;
@@ -693,7 +764,9 @@ function lireHash() {
 function demarrer(texte) {
   JEUX = lireTSV(texte);
   const nbConsoles = new Set(JEUX.map(j => j.console)).size;
-  $('resume').textContent = `${nb(JEUX.length)} jeux sur ${nbConsoles} consoles et plateformes.`;
+  const nbDlc = JEUX.reduce((s, j) => s + j.dlc.length, 0);
+  $('resume').textContent = `${nb(JEUX.length)} jeux${nbDlc ? ` et ${nb(nbDlc)} DLC` : ''} sur ${nbConsoles} consoles et plateformes.`;
+  $('option-dlc').hidden = !nbDlc;
   $('erreur').hidden = true;
   $('app').hidden = false;
   brancher();
