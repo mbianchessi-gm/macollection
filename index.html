@@ -307,7 +307,7 @@ dialog::backdrop { background: rgb(10 12 24 / .6); }
     <div class="options">
       <label><input type="checkbox" id="demat" checked> Inclure les jeux dématérialisés</label>
       <label><input type="checkbox" id="photos"> Seulement les jeux avec photos</label>
-      <label id="option-dlc" hidden><input type="checkbox" id="tout-dlc"> Déplier tous les DLC</label>
+      <label id="option-dlc" hidden><input type="checkbox" id="tout-dlc" checked> Déplier tous les DLC</label>
       <button class="lien" id="reset" type="button">Réinitialiser les filtres</button>
       <span class="compteur" id="compteur"></span>
     </div>
@@ -381,7 +381,7 @@ const MARQUES = [
 
 /* ============================================================ */
 const $ = id => document.getElementById(id);
-const etat = { liste: 'collection', q: '', console: '', marque: '', demat: true, etat: '', photos: false, tri: 'console', toutDlc: false };
+const etat = { liste: 'collection', q: '', console: '', marque: '', demat: true, etat: '', photos: false, tri: 'console', toutDlc: true };
 let JEUX = [];
 let RESULTATS = [];   // les jeux affichés, dans l'ordre de la liste (pour précédent / suivant)
 
@@ -532,11 +532,12 @@ function puces(j) {
 }
 
 // Sous-niveau DLC sous le jeu mère, repliable
-const dlcOuverts = new Set();
+// Blocs ouverts ou fermés à la main, à l'inverse du réglage « Déplier tous les DLC »
+const dlcBascules = new Set();
 function blocDlc(j) {
   if (!j.dlc.length) return '';
   const trouves = dlcTrouves(j);
-  const ouvert = etat.toutDlc || dlcOuverts.has(j.id) || trouves.length > 0;
+  const ouvert = (etat.toutDlc !== dlcBascules.has(j.id)) || trouves.length > 0;
   const n = j.dlc.length;
   return `<details class="dlc" data-dlc="${j.id}"${ouvert ? ' open' : ''}>
     <summary>${n} DLC${trouves.length ? ` <span class="sous">(${trouves.length} correspond${trouves.length > 1 ? 'ent' : ''} à la recherche)</span>` : ''}</summary>
@@ -696,11 +697,11 @@ function brancher() {
   ['console', 'etat', 'tri'].forEach(id => $(id).addEventListener('change', e => { etat[id] = e.target.value; maj(); }));
   $('photos').addEventListener('change', e => { etat.photos = e.target.checked; maj(); });
   $('demat').addEventListener('change', e => { etat.demat = e.target.checked; maj(); });
-  $('tout-dlc').addEventListener('change', e => { etat.toutDlc = e.target.checked; if (!etat.toutDlc) dlcOuverts.clear(); maj(); });
-  // On retient les blocs DLC ouverts à la main (l'événement « toggle » ne remonte pas : capture)
+  $('tout-dlc').addEventListener('change', e => { etat.toutDlc = e.target.checked; dlcBascules.clear(); maj(); });
+  // On retient les blocs DLC ouverts / fermés à la main (l'événement « toggle » ne remonte pas : capture)
   $('liste').addEventListener('toggle', e => {
     const d = e.target.closest && e.target.closest('[data-dlc]'); if (!d) return;
-    if (d.open) dlcOuverts.add(+d.dataset.dlc); else dlcOuverts.delete(+d.dataset.dlc);
+    if (d.open !== etat.toutDlc) dlcBascules.add(+d.dataset.dlc); else dlcBascules.delete(+d.dataset.dlc);
   }, true);
 
   $('onglets').addEventListener('click', e => {
