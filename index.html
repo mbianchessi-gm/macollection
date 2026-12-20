@@ -20,6 +20,8 @@
   --tag-ink: #2A2100;
   --hover: #F3F5F9;
   --alerte: #B4232A;
+  /* Dégradé des statistiques : du meilleur (o1) au moins bon (o5), o0 = non renseigné */
+  --o1: #0e3d7e; --o2: #1757ac; --o3: #257de0; --o4: #519ced; --o5: #84b9f3; --o0: #C5CAD6;
   --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
   --body: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
   color-scheme: light;
@@ -31,12 +33,14 @@
   :root:not([data-theme="light"]) {
     --bg: #151824; --surface: #1F2333; --ink: #E6E8F0; --muted: #9AA0B4;
     --line: #2E3347; --accent: #A5AEFF; --hover: #272C40; --alerte: #FF8F8F;
+    --o1: #cce3fd; --o2: #84b9f3; --o3: #338ced; --o4: #2370cd; --o5: #1757ac; --o0: #454B61;
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
   --bg: #151824; --surface: #1F2333; --ink: #E6E8F0; --muted: #9AA0B4;
   --line: #2E3347; --accent: #A5AEFF; --hover: #272C40; --alerte: #FF8F8F;
+  --o1: #cce3fd; --o2: #84b9f3; --o3: #338ced; --o4: #2370cd; --o5: #1757ac; --o0: #454B61;
   color-scheme: dark;
 }
 *, *::before, *::after { box-sizing: inherit; }
@@ -267,6 +271,67 @@ dialog::backdrop { background: rgb(10 12 24 / .6); }
   .options .compteur { margin-left: 0; width: 100%; }
   .dlc { padding-left: 14px; }
 }
+/* Panneau Statistiques (replié par défaut, ne touche pas à la liste) */
+.stats { margin: 18px 0 0; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
+.stats > summary {
+  cursor: pointer; padding: 12px 16px; list-style: none;
+  display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline;
+  font: 800 1.1rem/1.2 var(--display);
+}
+.stats > summary::-webkit-details-marker { display: none; }
+.stats > summary::before { content: "▸"; transition: transform .15s; display: inline-block; color: var(--accent); }
+.stats[open] > summary::before { transform: rotate(90deg); }
+.stats > summary .sous { font: 400 .9rem/1.3 var(--body); }
+.stats-grille { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); padding: 2px 16px 16px; }
+.carte { border: 1px solid var(--line); border-radius: 8px; padding: 14px; min-width: 0; }
+.carte.large { grid-column: 1 / -1; }
+.carte h3 { font: 800 1rem/1.2 var(--display); margin: 0 0 10px; }
+.carte h4 { font: 700 .9rem/1.2 var(--body); margin: 14px 0 6px; color: var(--muted); }
+.carte p { margin: 0 0 8px; }
+.carte .note { color: var(--muted); font-size: .85rem; margin: 8px 0 0; }
+.chiffres { display: flex; flex-wrap: wrap; gap: 10px 26px; margin-bottom: 12px; }
+.chiffres div { display: grid; }
+.chiffres strong { font: 800 1.7rem/1.1 var(--display); font-variant-numeric: tabular-nums; }
+.chiffres small { color: var(--muted); font-size: .85rem; }
+.empile { display: flex; gap: 2px; height: 22px; border-radius: 4px; overflow: hidden; }
+.empile span { background: var(--c); min-width: 3px; }
+.cles { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 3px; font-size: .9rem; }
+.cles li { display: flex; align-items: center; gap: 8px; }
+.cles i { width: 10px; height: 10px; border-radius: 2px; background: var(--c); flex: none; }
+.cles .n, .lignes .n { margin-left: auto; font-variant-numeric: tabular-nums; color: var(--muted); white-space: nowrap; }
+.cles .n b, .lignes .n b { color: var(--ink); }
+.lignes { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; font-size: .9rem; }
+.lignes li { display: flex; gap: 10px; align-items: baseline; }
+.lignes li.fort { font-weight: 700; }
+.act {
+  background: none; border: 0; padding: 0; color: inherit; cursor: pointer; text-align: left;
+  text-decoration: underline dotted; text-underline-offset: 3px; font-weight: inherit;
+}
+.act:hover { color: var(--accent); text-decoration-style: solid; }
+.hb { display: grid; grid-template-columns: minmax(80px, max-content) 1fr auto; gap: 5px 10px; align-items: center; font-size: .9rem; }
+.hb .n { font-variant-numeric: tabular-nums; text-align: right; }
+.piste span { display: block; height: 10px; background: var(--o3); border-radius: 0 4px 4px 0; min-width: 2px; }
+.tab-stats { width: 100%; border-collapse: collapse; font-size: .9rem; font-variant-numeric: tabular-nums; }
+.tab-stats th { text-align: right; font-weight: 400; color: var(--muted); font-size: .8rem; padding: 0 0 6px 12px; white-space: nowrap; }
+.tab-stats td { padding: 4px 0 4px 12px; text-align: right; white-space: nowrap; border-top: 1px solid var(--line); }
+.tab-stats th:first-child, .tab-stats td:first-child { text-align: left; padding-left: 0; white-space: normal; }
+.tab-stats td.piste { width: 35%; text-align: left; }
+.tab-stats .faible { color: var(--alerte); font-weight: 700; }
+.alerte-ligne .n b { color: var(--alerte); }
+.ok { color: var(--muted); }
+.filtre-stat {
+  display: inline-flex; align-items: center; gap: 6px; font-size: .9rem;
+  background: var(--tag); color: var(--tag-ink); border-radius: 999px; padding: 3px 4px 3px 12px;
+}
+.filtre-stat[hidden] { display: none; }
+.filtre-stat button {
+  border: 0; background: rgb(0 0 0 / .12); color: inherit; border-radius: 50%;
+  width: 24px; height: 24px; cursor: pointer; line-height: 1; font-size: 1rem;
+}
+@media (max-width: 760px) {
+  .stats-grille { grid-template-columns: 1fr; padding: 2px 10px 12px; }
+  .tab-stats td.piste, .tab-stats th.piste, .tab-stats .col-demat { display: none; }
+}
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 </style>
 </head>
@@ -282,6 +347,11 @@ dialog::backdrop { background: rgb(10 12 24 / .6); }
       <div class="etagere-barre" id="etagere"></div>
       <div class="legende" id="legende"></div>
     </section>
+
+    <details class="stats" id="stats">
+      <summary>Statistiques <span class="sous" id="stats-portee"></span></summary>
+      <div class="stats-grille" id="stats-corps"></div>
+    </details>
 
     <nav class="onglets" id="onglets" role="tablist" aria-label="Listes"></nav>
 
@@ -304,10 +374,11 @@ dialog::backdrop { background: rgb(10 12 24 / .6); }
         </select>
       </label>
     </div>
-    <div class="options">
+    <div class="options" id="options">
       <label><input type="checkbox" id="demat" checked> Inclure les jeux dématérialisés</label>
       <label><input type="checkbox" id="photos"> Seulement les jeux avec photos</label>
       <label id="option-dlc" hidden><input type="checkbox" id="tout-dlc" checked> Déplier tous les DLC</label>
+      <span class="filtre-stat" id="filtre-stat" hidden><span id="filtre-stat-nom"></span><button type="button" id="filtre-stat-x" aria-label="Retirer ce filtre" title="Retirer ce filtre">×</button></span>
       <button class="lien" id="reset" type="button">Réinitialiser les filtres</button>
       <span class="compteur" id="compteur"></span>
     </div>
@@ -381,8 +452,10 @@ const MARQUES = [
 
 /* ============================================================ */
 const $ = id => document.getElementById(id);
-const etat = { liste: 'collection', q: '', console: '', marque: '', demat: true, etat: '', photos: false, tri: 'console', toutDlc: true };
+const etat = { liste: 'collection', q: '', console: '', marque: '', demat: true, etat: '', photos: false, tri: 'console', toutDlc: true,
+  special: null };   // filtre posé depuis les statistiques : { nom, test }
 let JEUX = [];
+let ORPHELINS = 0;    // lignes DLC sans jeu mère
 let RESULTATS = [];   // les jeux affichés, dans l'ordre de la liste (pour précédent / suivant)
 
 const norm = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
@@ -471,6 +544,7 @@ function lireTSV(texte) {
     jeux.push(j);
   });
   jeux.forEach(j => j.dlc.sort((a, b) => coll.compare(a.titre, b.titre)));
+  ORPHELINS = orphelins;
   if (orphelins) console.warn(`${orphelins} ligne(s) DLC sans jeu mère ignorée(s).`);
   return jeux;
 }
@@ -483,6 +557,7 @@ function passeFiltres(j, sauf) {
   if (!etat.demat && j.demat) return false;
   if (etat.etat && j.etatGeneral !== etat.etat) return false;
   if (etat.photos && !j.photos.length) return false;
+  if (etat.special && !etat.special.test(j)) return false;
   if (etat.q) {
     const mots = norm(etat.q).split(/\s+/).filter(Boolean);
     if (!mots.every(m => j.cherche.includes(m)) && !dlcTrouves(j).length) return false;
@@ -602,6 +677,9 @@ function rendre() {
     if (total > 0) compte += ` (${L.libellePrix.toLowerCase()} total : ${euros.format(total)})`;
   }
   $('compteur').textContent = compte;
+  $('filtre-stat').hidden = !etat.special;
+  $('filtre-stat-nom').textContent = etat.special ? etat.special.nom : '';
+  rendreStats(res);
 }
 
 /* ---------- Fiche détaillée ---------- */
@@ -679,6 +757,242 @@ function changerDeJeu(pas) {
   if (document.activeElement && document.activeElement.disabled) $('fermer').focus();
 }
 
+/* ---------- Statistiques ---------- */
+const ORDRE_ETATS = ['Neuf', 'Scellé', 'Très bon', 'Bon', 'Moyen', 'Mauvais'];
+const COMPOSANTS = [['etatDisque', 'Disque'], ['etatNotice', 'Notice'], ['etatBoite', 'Boîte'], ['etatJaquette', 'Jaquette']];
+const estAbsent = v => /^absente?$/i.test(v);
+const estPresent = v => v !== '' && !estAbsent(v);
+const pct = (a, b) => b ? Math.round(a * 100 / b) + '\u202f%' : '—';
+const estNeuf = j => /^(neuf|scelle)/.test(norm(j.etatGeneral));
+
+// Catégorie de complétude d'un jeu physique
+function completude(j) {
+  if (estNeuf(j)) return 'neuf';
+  if (j.loose) return 'loose';
+  if (COMPOSANTS.every(([k]) => estPresent(j[k]))) return 'complet';
+  if (COMPOSANTS.every(([k]) => j[k] === '')) return 'inconnu';
+  return 'incomplet';
+}
+const estComplet = j => ['neuf', 'complet'].includes(completude(j));
+const CATS_COMPLETUDE = [
+  { id: 'neuf',      nom: 'Neuf ou scellé', c: 'var(--o1)' },
+  { id: 'complet',   nom: 'Complet',        c: 'var(--o2)' },
+  { id: 'incomplet', nom: 'Incomplet',      c: 'var(--o4)' },
+  { id: 'loose',     nom: 'Loose (ni boîte ni jaquette)', c: 'var(--o5)' },
+  { id: 'inconnu',   nom: 'Non renseigné',  c: 'var(--o0)' },
+];
+// Éléments absents (les jeux loose sont mis à part)
+const manquants = j => j.loose ? [] : COMPOSANTS.filter(([k]) => estAbsent(j[k]));
+const unSeulManque = j => !j.loose && !estNeuf(j) && manquants(j).length === 1
+  && COMPOSANTS.filter(([k]) => estPresent(j[k])).length === 3;
+
+function couleurEtat(e) {
+  const n = norm(e);
+  if (/^(neuf|scelle)/.test(n)) return 'var(--o1)';
+  if (/^tres bon/.test(n)) return 'var(--o2)';
+  if (/^bon/.test(n)) return 'var(--o3)';
+  if (/^moyen/.test(n)) return 'var(--o4)';
+  if (/^mauvais/.test(n)) return 'var(--o5)';
+  return 'var(--o0)';
+}
+
+// Chaque chiffre cliquable enregistre son action ici
+let ACTIONS = [];
+let consolesToutes = false;
+const act = (texte, fn) => { ACTIONS.push(fn); return `<button type="button" class="act" data-act="${ACTIONS.length - 1}">${texte}</button>`; };
+
+function allerALaListe() {
+  const doux = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+  $('options').scrollIntoView({ behavior: doux ? 'smooth' : 'auto', block: 'start' });
+}
+// Filtre posé depuis les statistiques ; « liste » change d'onglet, « reinit » efface les autres filtres
+function filtrerPar(nom, test, liste, reinit) {
+  if (reinit) {
+    Object.assign(etat, { q: '', console: '', marque: '', demat: true, etat: '', photos: false });
+    $('q').value = ''; $('console').value = ''; $('etat').value = ''; $('photos').checked = false; $('demat').checked = true;
+  }
+  etat.special = { nom, test };
+  if (liste) { etat.liste = liste; history.replaceState(null, '', '#' + liste); }
+  rendre(); allerALaListe();
+}
+function filtrerConsole(c) { etat.console = c; $('console').value = c; rendre(); allerALaListe(); }
+function filtrerEtat(e) { etat.etat = e; $('etat').value = e; rendre(); allerALaListe(); }
+
+function barreEmpilee(parts, total) {
+  const vis = parts.filter(p => p.n);
+  return `<div class="empile" role="img" aria-label="${esc(vis.map(p => `${p.nom} : ${p.n}`).join(', '))}">` +
+    vis.map(p => `<span style="--c:${p.c};flex:${p.n}" title="${esc(p.nom)} : ${nb(p.n)} (${pct(p.n, total)})"></span>`).join('') +
+    '</div><ul class="cles">' +
+    vis.map(p => `<li><i style="--c:${p.c}"></i>${p.fn ? act(esc(p.nom), p.fn) : esc(p.nom)}<span class="n"><b>${nb(p.n)}</b> · ${pct(p.n, total)}</span></li>`).join('') +
+    '</ul>';
+}
+function barres(items) {
+  const max = Math.max(1, ...items.map(i => i.n));
+  return '<div class="hb">' + items.map(i =>
+    `<span>${i.fn ? act(esc(i.nom), i.fn) : esc(i.nom)}</span><span class="piste"><span style="width:${i.n / max * 100}%"></span></span><span class="n">${nb(i.n)}</span>`
+  ).join('') + '</div>';
+}
+const compter = (t, cle) => t.reduce((m, j) => { const k = cle(j); m.set(k, (m.get(k) || 0) + 1); return m; }, new Map());
+const carte = (titre, corps, large) => `<section class="carte${large ? ' large' : ''}"><h3>${titre}</h3>${corps}</section>`;
+
+function rendreStats(res) {
+  const L = listeActive();
+  $('stats-portee').textContent = `sur les ${nb(res.length)} jeux affichés (${L.nom}${etat.console || etat.marque || etat.q || etat.etat || etat.photos || !etat.demat || etat.special ? ', avec vos filtres' : ''})`;
+  if (!$('stats').open) return;
+  ACTIONS = [];
+  const phys = res.filter(j => !j.demat);
+  const html = [];
+
+  // 1. Complétude
+  if (phys.length) {
+    const cats = compter(phys, completude);
+    const nComplets = (cats.get('neuf') || 0) + (cats.get('complet') || 0);
+    html.push(carte('Complétude', `<div class="chiffres">
+        <div><strong>${pct(nComplets, phys.length)}</strong><small>de jeux complets (${nb(nComplets)} sur ${nb(phys.length)})</small></div></div>` +
+      barreEmpilee(CATS_COMPLETUDE.map(c => ({ ...c, n: cats.get(c.id) || 0,
+        fn: () => filtrerPar(c.nom, j => !j.demat && completude(j) === c.id) })), phys.length) +
+      '<p class="note">Complet : disque, notice, boîte et jaquette présents. Jeux physiques uniquement.</p>'));
+  } else html.push(carte('Complétude', '<p class="ok">Aucun jeu physique dans la sélection.</p>'));
+
+  // 3. État général
+  if (phys.length) {
+    const etats = compter(phys, j => j.etatGeneral);
+    const cles = [...etats.keys()].filter(Boolean).sort((a, b) =>
+      (ORDRE_ETATS.indexOf(a) + 99) % 99 - (ORDRE_ETATS.indexOf(b) + 99) % 99 || coll.compare(a, b));
+    const parts = cles.map(e => ({ nom: e, n: etats.get(e), c: couleurEtat(e), fn: () => filtrerEtat(e) }));
+    if (etats.get('')) parts.push({ nom: 'Non renseigné', n: etats.get(''), c: 'var(--o0)',
+      fn: () => filtrerPar('État général non renseigné', j => !j.demat && !j.etatGeneral) });
+    html.push(carte('État général', barreEmpilee(parts, phys.length)));
+  }
+
+  // 4. Ce qu'il manque
+  if (phys.length) {
+    const un = phys.filter(unSeulManque);
+    const lignes = COMPOSANTS.map(([k, nom]) => {
+      const n = phys.filter(j => !j.loose && estAbsent(j[k])).length;
+      const libelle = `${nom} manquant${nom === 'Disque' ? '' : 'e'}`;
+      return `<li>${n ? act(libelle, () => filtrerPar(libelle, j => !j.demat && !j.loose && estAbsent(j[k]))) : libelle}<span class="n"><b>${nb(n)}</b></span></li>`;
+    });
+    const parElement = COMPOSANTS.map(([k, nom]) => [nom, un.filter(j => estAbsent(j[k])).length]).filter(([, n]) => n);
+    html.push(carte('Ce qu’il manque', `<div class="chiffres"><div><strong>${un.length ? act(nb(un.length),
+        () => filtrerPar('Il ne manque qu’un élément', j => !j.demat && unSeulManque(j))) : 0}</strong>
+        <small>jeux à qui il ne manque qu’un élément${parElement.length ? ' (' + parElement.map(([n, c]) => `${n.toLowerCase()} : ${c}`).join(', ') + ')' : ''}</small></div></div>
+      <ul class="lignes">${lignes.join('')}</ul>
+      <p class="note">Hors jeux loose (ni boîte ni jaquette), comptés à part dans la complétude.</p>`));
+  }
+
+  // 5. Photos
+  if (res.length) {
+    const avec = res.filter(j => j.photos.length).length, sans = res.length - avec;
+    const nbPhotos = res.reduce((s, j) => s + j.photos.length, 0);
+    html.push(carte('Photos', `<div class="chiffres">
+        <div><strong>${pct(avec, res.length)}</strong><small>des jeux ont au moins une photo</small></div>
+        <div><strong>${nb(nbPhotos)}</strong><small>photos en tout</small></div></div>
+      <ul class="lignes"><li>${sans ? act('Jeux sans photo', () => filtrerPar('Sans photo', j => !j.photos.length)) : 'Jeux sans photo'}<span class="n"><b>${nb(sans)}</b></span></li>
+      <li>${avec ? act('Jeux avec photos', () => filtrerPar('Avec photos', j => j.photos.length > 0)) : 'Jeux avec photos'}<span class="n"><b>${nb(avec)}</b></span></li></ul>`));
+  }
+
+  // 6. Physique / dématérialisé
+  if (res.length) {
+    const nDemat = res.length - phys.length;
+    html.push(carte('Physique ou dématérialisé', barreEmpilee([
+      { nom: 'Physiques', n: phys.length, c: 'var(--o2)', fn: () => filtrerPar('Jeux physiques', j => !j.demat) },
+      { nom: 'Dématérialisés', n: nDemat, c: 'var(--o4)', fn: () => filtrerPar('Jeux dématérialisés', j => j.demat) },
+    ], res.length) + (etat.demat ? '' : '<p class="note">Les jeux dématérialisés sont exclus par vos filtres.</p>')));
+  }
+
+  // 7. Zones
+  if (res.length) {
+    const zones = compter(res, j => texteZone(j.zone));
+    const items = [...zones].sort((a, b) => b[1] - a[1]).map(([z, n]) => ({
+      nom: z || 'Non renseignée', n, fn: () => filtrerPar('Zone : ' + (z || 'non renseignée'), j => texteZone(j.zone) === z) }));
+    html.push(carte('Zones', barres(items)));
+  }
+
+  // 8. Argent (toutes listes confondues, avec les autres filtres)
+  {
+    const base = JEUX.filter(j => passeFiltres(j, 'liste'));
+    const bloc = (titre, jeux, champ, liste, libSans) => {
+      if (!jeux.length) return `<h4>${titre}</h4><p class="ok">Aucun jeu.</p>`;
+      const prix = jeux.map(j => j[champ]).filter(p => p > 0);
+      const total = prix.reduce((s, p) => s + p, 0);
+      const sans = jeux.length - prix.length;
+      return `<h4>${titre}</h4><div class="chiffres">
+          <div><strong>${total ? euros.format(total) : '—'}</strong><small>au total (${nb(jeux.length)} jeux)</small></div>
+          <div><strong>${prix.length ? euros.format(total / prix.length) : '—'}</strong><small>prix moyen</small></div>
+          <div><strong>${prix.length ? euros.format(Math.max(...prix)) : '—'}</strong><small>le plus cher</small></div></div>
+        <ul class="lignes"><li class="${sans ? 'alerte-ligne' : ''}">${sans ? act(libSans, () => filtrerPar(libSans, j => !j[champ], liste)) : libSans}<span class="n"><b>${nb(sans)}</b></span></li></ul>`;
+    };
+    html.push(carte('Argent',
+      bloc('À vendre', base.filter(j => j.aVendre), 'prixVente', 'avendre', 'Annonces sans prix de vente') +
+      bloc('Mes recherches', base.filter(j => j.aAcheter), 'prixVu', 'recherches', 'Jeux recherchés sans prix constaté') +
+      '<p class="note">Toutes listes confondues, avec les autres filtres.</p>'));
+  }
+
+  // 9. DLC
+  if (JEUX.some(j => j.dlc.length)) {
+    const avecDlc = res.filter(j => j.dlc.length);
+    if (avecDlc.length) {
+      const total = avecDlc.reduce((s, j) => s + j.dlc.length, 0);
+      const top = [...avecDlc].sort((a, b) => b.dlc.length - a.dlc.length || coll.compare(a.titre, b.titre)).slice(0, 5);
+      const parConsole = new Map();
+      avecDlc.forEach(j => parConsole.set(j.console, (parConsole.get(j.console) || 0) + j.dlc.length));
+      html.push(carte('DLC', `<div class="chiffres">
+          <div><strong>${nb(total)}</strong><small>DLC</small></div>
+          <div><strong>${nb(avecDlc.length)}</strong><small>jeux avec DLC</small></div></div>
+        <h4>Les plus fournis</h4>
+        <ul class="lignes">${top.map(j => `<li>${act(esc(j.titre), () => ouvrirFiche(j))} <span class="sous">${esc(j.console)}</span><span class="n"><b>${nb(j.dlc.length)}</b></span></li>`).join('')}</ul>
+        <h4>Par console</h4>` +
+        barres([...parConsole].sort((a, b) => b[1] - a[1]).slice(0, 6).map(([c, n]) => ({ nom: c, n, fn: () => filtrerConsole(c) })))));
+    } else html.push(carte('DLC', '<p class="ok">Aucun DLC dans la sélection.</p>'));
+  }
+
+  // 10. Contrôle des données (sur tout le fichier)
+  {
+    const controles = [
+      ['À vendre sans être dans la collection', j => j.aVendre && !j.acquis, 'avendre'],
+      ['Annonces sans prix de vente',            j => j.aVendre && !j.prixVente, 'avendre'],
+      ['Jeux recherchés sans prix constaté',     j => j.aAcheter && !j.prixVu, 'recherches'],
+      ['À la fois dans la collection et recherchés', j => j.acquis && j.aAcheter, 'collection'],
+      ['Jeux physiques sans état général',       j => j.acquis && !j.demat && !j.etatGeneral, 'collection'],
+      ['Jeux physiques sans code produit',       j => j.acquis && !j.demat && !j.code, 'collection'],
+    ].map(([nom, test, liste]) => ({ nom, test, liste, n: JEUX.filter(test).length })).filter(c => c.n);
+    const lignes = controles.map(c => `<li class="alerte-ligne">${act(c.nom, () => filtrerPar(c.nom, c.test, c.liste, true))}<span class="n"><b>${nb(c.n)}</b></span></li>`);
+    if (ORPHELINS) lignes.push(`<li class="alerte-ligne">Lignes DLC sans jeu juste au-dessus (ignorées)<span class="n"><b>${nb(ORPHELINS)}</b></span></li>`);
+    html.push(carte('Contrôle des données', lignes.length
+      ? `<ul class="lignes">${lignes.join('')}</ul><p class="note">Sur tout le fichier. Un clic efface les autres filtres et affiche les jeux concernés.</p>`
+      : '<p class="ok">Aucune incohérence détectée dans le fichier.</p>'));
+  }
+
+  // 2. Par console (carte large, en bas)
+  if (res.length) {
+    const parConsole = new Map();
+    res.forEach(j => { if (!parConsole.has(j.console)) parConsole.set(j.console, []); parConsole.get(j.console).push(j); });
+    const lignes = [...parConsole].sort((a, b) => b[1].length - a[1].length || coll.compare(a[0], b[0]));
+    const max = lignes[0][1].length;
+    const visibles = consolesToutes ? lignes : lignes.slice(0, 10);
+    const rangs = visibles.map(([c, t]) => {
+      const p = t.filter(j => !j.demat);
+      const comp = p.filter(estComplet).length;
+      const ph = t.filter(j => j.photos.length).length;
+      const tauxComp = p.length ? comp / p.length : 1, tauxPh = ph / t.length;
+      return `<tr><td>${act(esc(c), () => filtrerConsole(c))}</td>
+        <td class="piste"><span style="width:${t.length / max * 100}%"></span></td>
+        <td><b>${nb(t.length)}</b></td>
+        <td${p.length && tauxComp < .5 ? ' class="faible"' : ''}>${p.length ? pct(comp, p.length) : '—'}</td>
+        <td${tauxPh < .5 ? ' class="faible"' : ''}>${pct(ph, t.length)}</td>
+        <td class="col-demat">${pct(t.length - p.length, t.length)}</td></tr>`;
+    }).join('');
+    html.push(carte('Par console', `<table class="tab-stats">
+        <thead><tr><th>Console</th><th class="piste"></th><th>Jeux</th><th>Complets</th><th>Photos</th><th class="col-demat">Démat.</th></tr></thead>
+        <tbody>${rangs}</tbody></table>
+      ${lignes.length > 10 ? `<p class="note"><button type="button" class="lien" data-voir-consoles>${consolesToutes ? 'Afficher seulement les 10 premières' : `Afficher les ${nb(lignes.length)} consoles`}</button></p>` : ''}
+      <p class="note">Complets : part des jeux physiques complets. En rouge : moins de 50 %.</p>`, true));
+  }
+
+  $('stats-corps').innerHTML = html.join('');
+}
+
 /* ---------- Événements ---------- */
 function brancher() {
   const consoles = [...new Set(JEUX.map(j => j.console))];
@@ -719,10 +1033,22 @@ function brancher() {
   $('legende').addEventListener('click', choixMarque);
 
   $('reset').addEventListener('click', () => {
-    Object.assign(etat, { q: '', console: '', marque: '', demat: true, etat: '', photos: false });
+    Object.assign(etat, { q: '', console: '', marque: '', demat: true, etat: '', photos: false, special: null });
     $('q').value = ''; $('console').value = ''; $('etat').value = ''; $('photos').checked = false; $('demat').checked = true;
     maj();
   });
+
+  // Statistiques : calculées seulement quand le panneau est ouvert
+  $('stats').addEventListener('toggle', () => {
+    try { localStorage.setItem('jeux-stats-ouvert', $('stats').open ? '1' : '0'); } catch (e) {}
+    if ($('stats').open) rendreStats(RESULTATS);
+  });
+  $('stats-corps').addEventListener('click', e => {
+    const a = e.target.closest('[data-act]');
+    if (a) { const fn = ACTIONS[+a.dataset.act]; if (fn) fn(); return; }
+    if (e.target.closest('[data-voir-consoles]')) { consolesToutes = !consolesToutes; rendreStats(RESULTATS); }
+  });
+  $('filtre-stat-x').addEventListener('click', () => { etat.special = null; maj(); });
 
   $('liste').addEventListener('click', e => {
     const b = e.target.closest('[data-id]');
@@ -771,6 +1097,7 @@ function demarrer(texte) {
   $('erreur').hidden = true;
   $('app').hidden = false;
   brancher();
+  try { if (localStorage.getItem('jeux-stats-ouvert') === '1') $('stats').open = true; } catch (e) {}
   lireHash();
   rendre();
 }
