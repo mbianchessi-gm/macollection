@@ -6039,12 +6039,12 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <Sega DreamCast>	Sonic Adventure 1			0	0	0	1	0																	0	0	0
 <Sega DreamCast>	Sonic Adventure 2			0	0	0	1	0																	0	0	0
 <Nintendo Gamecube>	Beyond Good & Evil			0	0	0	1	0																	0	0	0
-<Nintendo 3DS>	Mario Kart Kart 7			0	0	0	1	0																	0	0	0
+<Nintendo 3DS>	Mario Kart 7			1	0	0	0	0																	0	0	0
 <Microsoft XBox 360>	Crackdown			0	0	0	1	0																	0	0	0
 <Microsoft XBox 360>	Crackdown 2			0	0	0	1	0																	0	0	0
 <Microsoft One>	Crackdown 3			0	0	0	1	0																	0	0	0
 <Sega DreamCast>	Jet Set Radio			0	0	0	1	0																	0	0	0
-<Nintendo 3DS>	Super Mario 3D Land			0	1	0	0	0																	0	0	0
+<Nintendo 3DS>	Super Mario 3D Land			1	0	0	0	0																	0	0	0
 <Nintendo Wii>	Xenoblade Chronicles			0	0	0	1	0																	0	0	0
 <Nintendo Wii U>	New Super Luigi Bros. U			0	1	0	0	0																	0	0	15
 <Nintendo Gamecube>	The Legend of Zelda : Collector's Edition			0	0	0	1	0																	0	0	0
@@ -6101,10 +6101,10 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <Nintendo Wii U>	New Super Mario Bros. U			0	0	1	0	0																	0	0	0
 <Nintendo Wii>	New Super Mario Bros. Wii			0	0	1	0	0																	0	0	0
 <Nintendo DS>	The Legend of Zelda : Spirit Tracks [Limited Edition]			0	0	0	1	0																	0	0	0
-<Nintendo 3DS>	New Super Mario Bros. 2			0	0	1	0	0																	0	0	0
+<Nintendo 3DS>	New Super Mario Bros. 2			1	0	0	0	0																	0	0	0
 <Nintendo Wii U>	New Super Mario Bros. U + New Super Luigi U			0	0	0	1	0																	0	0	0
 <Nintendo Switch>	New Super Mario Bros. U Deluxe			0	1	0	0	0																	0	0	0
-<Nintendo 3DS>	Mario & Luigi : Dream Team Bros			0	1	0	0	0																	0	0	0
+<Nintendo 3DS>	Mario & Luigi : Dream Team Bros			1	0	0	0	0																	0	0	0
 <Nintendo 3DS>	Mario & Luigi : Paper Jam Bros			0	0	0	1	0																	0	0	0
 <Nintendo 3DS>	Mario & Luigi : Paper Jam Bros [Collector]			0	0	0	1	0																	0	0	0
 <Nintendo 3DS>	Mario & Luigi : Voyage au centre de Bowser + L'épopée de Bowser Jr.			0	1	0	0	0																	0	0	15
@@ -6173,8 +6173,10 @@ Série	Titre	Zone	Code produit	Acquis	A acheter	En commande	Pour plus tard	Déma
 <Sony Playstation 4>	Borderlands 3			0	0	0	1	0																	0	0	0
 <Sony Playstation 4>	Borderlands 4			0	0	0	1	0																	0	0	0
 <Sony Playstation 3>	Tales from the Borderlands			0	0	0	1	0																	0	0	0
-<Sony Playstation 4>	New Tales from the Borderlands			0	0	0	1	0																	0	0	0
+<Sony Playstation 4>	New Tales from the Borderlands [Deluxe Edition]			1	0	0	0	0																	0	0	0
 <Sony Playstation 5>	Bleak Faith Forsaken	PAL (boite FR)	PPSA-22299	1	0	0	0	0	Scellé	Neuf	Neuf	Neuf	Neuf		Bleak Faith Forsaken (2).jpg	Bleak Faith Forsaken (1).jpg									0	0	0
 <Nintendo 3DS>	Mario Kart 7			1	0	0	0	1																	0	0	0
 <Sony Playstation 2>	Deus Ex			0	0	0	1	0																	0	0	0
 <Microsoft Xbox>	Deus Ex : Invisible War			0	0	0	1	0																	0	0	0
+<Nintendo 3DS>	Paper Mario: Sticker Star			1	0	0	0	0																	0	0	0
+<Nintendo 3DS>	Super Smash Bros. for Nintendo 3DS			1	0	0	0	0																	0	0	0
